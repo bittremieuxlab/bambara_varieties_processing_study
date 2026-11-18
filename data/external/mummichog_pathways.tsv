@@ -1,0 +1,1201 @@
+variety	model	pathway	overlap_size	pathway_size	p-value	overlap_EmpiricalCompounds (id)	overlap_features (id)	overlap_features (name)
+red	A. flavus	Aflatoxin biosynthesis	6	9	0.0001414127130028	E243,E33,E151,E244,E152,E236	C06800/C20444,C20500/C20501,C20453,C20499,C20453,C16753	Aflatoxin B1/Dihydrodemethylsterigmatocystin$(1'S,5'S)-5'-Hydroxyaverantin/(1'S,5'R)-5'-Hydroxyaverantin$Norsolorinic acid anthrone$(1'S)-Averantin$Norsolorinic acid anthrone$Aflatoxin B2
+red	A. flavus	Biosynthesis of various siderophores	2	2	0.0090201109079706	E220,E119	C23203,C23207	Triacetylfusarinine C$N5-Anhydromevalonyl-N5-hydroxy-L-ornithine
+red	A. flavus	Tyrosine metabolism	4	12	0.0513429157281239	E16,E131,E17,E28	,,,	$$$
+red	A. flavus	Pantothenate and CoA biosynthesis	3	9	0.0773931576448722	E246,E245,E247	,,	$$
+red	A. flavus	Fructose and mannose metabolism	2	6	0.1275845698528297	E54,E186	,	$
+red	A. flavus	Taurine and hypotaurine metabolism	2	6	0.1275845698528297	E166,E165	,	$
+red	A. flavus	Indole diterpene alkaloid biosynthesis	1	2	0.1434025918930112	E310		
+red	A. flavus	Galactose metabolism	2	7	0.167887193058656	E54,E31	,	$
+red	A. flavus	Valine, leucine and isoleucine degradation	2	8	0.2076342663205422	E122,E19	,	$
+red	A. flavus	Cyanoamino acid metabolism	1	3	0.2107756487308209	E111		
+red	A. flavus	Valine, leucine and isoleucine biosynthesis	2	9	0.2509873637640024	E123,E122	,	$
+red	A. flavus	Glycine, serine and threonine metabolism	1	4	0.2778658801426248	E19		
+red	A. flavus	One carbon pool by folate	1	4	0.2778658801426248	E19		
+red	A. flavus	Butanoate metabolism	1	5	0.324905809032232	E19		
+red	A. flavus	beta-Alanine metabolism	1	5	0.324905809032232	E19		
+red	A. flavus	Sphingolipid metabolism	4	23	0.3307845375299239	E292,E28,E265,E298	,,,	$$$
+red	A. flavus	2-Oxocarboxylic acid metabolism	3	18	0.348774254805507	E123,E122,E19	,,	$$
+red	A. flavus	Pyruvate metabolism	1	6	0.3581680993121282	E123		
+red	A. flavus	Glycerophospholipid metabolism	1	6	0.3581680993121282	E28		
+red	A. flavus	Alanine, aspartate and glutamate metabolism	1	6	0.3581680993121282	E19		
+red	A. flavus	Purine metabolism	2	13	0.368844759143847	E242,E87	,	$
+red	A. flavus	Starch and sucrose metabolism	1	7	0.3815112978656781	E31		
+red	A. flavus	Ubiquinone and other terpenoid-quinone biosynthesis	1	7	0.3815112978656781	E17		
+red	A. flavus	Cysteine and methionine metabolism	1	8	0.3976323471480086	E19		
+red	A. flavus	Arginine and proline metabolism	1	9	0.4090665750851001	E19		
+red	A. flavus	Nucleotide metabolism	1	10	0.4170462924616923	E87		
+red	A. flavus	Lipoic acid metabolism	1	10	0.4170462924616923	E122		
+red	A. flavus	alpha-Linolenic acid metabolism	1	13	0.4270966959929698	E230		
+red	A. flavus	Biosynthesis of amino acids	2	22	0.4282279976969929	E123,E122	,	$
+red	A. flavus	Biosynthesis of cofactors	1	26	0.4338036989525358	E17		
+red	A. flavus	Carbon metabolism	0	6	0.433854203492894			
+red	A. flavus	Fatty acid metabolism	0	5	0.433854203492894			
+red	A. flavus	Biosynthesis of nucleotide sugars	0	2	0.433854203492894			
+red	A. flavus	Nitrogen cycle	0	0	0.433854203492894			
+red	A. flavus	Sulfur cycle	0	1	0.433854203492894			
+red	A. flavus	Glycolysis / Gluconeogenesis	0	2	0.433854203492894			
+red	A. flavus	Citrate cycle (TCA cycle)	0	3	0.433854203492894			
+red	A. flavus	Pentose phosphate pathway	0	2	0.433854203492894			
+red	A. flavus	Pentose and glucuronate interconversions	0	2	0.433854203492894			
+red	A. flavus	Ascorbate and aldarate metabolism	0	2	0.433854203492894			
+red	A. flavus	Glyoxylate and dicarboxylate metabolism	0	5	0.433854203492894			
+red	A. flavus	Propanoate metabolism	0	4	0.433854203492894			
+red	A. flavus	C5-Branched dibasic acid metabolism	0	3	0.433854203492894			
+red	A. flavus	Inositol phosphate metabolism	0	1	0.433854203492894			
+red	A. flavus	Carbon fixation by Calvin cycle	0	2	0.433854203492894			
+red	A. flavus	Methane metabolism	0	4	0.433854203492894			
+red	A. flavus	Nitrogen metabolism	0	4	0.433854203492894			
+red	A. flavus	Sulfur metabolism	0	2	0.433854203492894			
+red	A. flavus	Fatty acid biosynthesis	0	5	0.433854203492894			
+red	A. flavus	Fatty acid elongation	0	4	0.433854203492894			
+red	A. flavus	Fatty acid degradation	0	5	0.433854203492894			
+red	A. flavus	Steroid biosynthesis	0	9	0.433854203492894			
+red	A. flavus	Glycerolipid metabolism	0	1	0.433854203492894			
+red	A. flavus	Ether lipid metabolism	0	2	0.433854203492894			
+red	A. flavus	Arachidonic acid metabolism	0	0	0.433854203492894			
+red	A. flavus	Linoleic acid metabolism	0	8	0.433854203492894			
+red	A. flavus	Biosynthesis of unsaturated fatty acids	0	4	0.433854203492894			
+red	A. flavus	Pyrimidine metabolism	0	1	0.433854203492894			
+red	A. flavus	Lysine biosynthesis	0	3	0.433854203492894			
+red	A. flavus	Lysine degradation	0	4	0.433854203492894			
+red	A. flavus	Arginine biosynthesis	0	3	0.433854203492894			
+red	A. flavus	Histidine metabolism	0	1	0.433854203492894			
+red	A. flavus	Phenylalanine metabolism	0	4	0.433854203492894			
+red	A. flavus	Tryptophan metabolism	0	3	0.433854203492894			
+red	A. flavus	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.433854203492894			
+red	A. flavus	Phosphonate and phosphinate metabolism	0	2	0.433854203492894			
+red	A. flavus	Selenocompound metabolism	0	2	0.433854203492894			
+red	A. flavus	D-Amino acid metabolism	0	3	0.433854203492894			
+red	A. flavus	Glutathione metabolism	0	7	0.433854203492894			
+red	A. flavus	Amino sugar and nucleotide sugar metabolism	0	2	0.433854203492894			
+red	A. flavus	Biosynthesis of various nucleotide sugars	0	1	0.433854203492894			
+red	A. flavus	N-Glycan biosynthesis	0	2	0.433854203492894			
+red	A. flavus	Various types of N-glycan biosynthesis	0	0	0.433854203492894			
+red	A. flavus	Mannose type O-glycan biosynthesis	0	0	0.433854203492894			
+red	A. flavus	Other types of O-glycan biosynthesis	0	0	0.433854203492894			
+red	A. flavus	Glycosaminoglycan degradation	0	0	0.433854203492894			
+red	A. flavus	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	0	5	0.433854203492894			
+red	A. flavus	Glycosphingolipid biosynthesis	0	0	0.433854203492894			
+red	A. flavus	Thiamine metabolism	0	3	0.433854203492894			
+red	A. flavus	Riboflavin metabolism	0	6	0.433854203492894			
+red	A. flavus	Vitamin B6 metabolism	0	2	0.433854203492894			
+red	A. flavus	Nicotinate and nicotinamide metabolism	0	5	0.433854203492894			
+red	A. flavus	Biotin metabolism	0	4	0.433854203492894			
+red	A. flavus	Folate biosynthesis	0	5	0.433854203492894			
+red	A. flavus	Porphyrin metabolism	0	5	0.433854203492894			
+red	A. flavus	Terpenoid backbone biosynthesis	0	4	0.433854203492894			
+red	A. flavus	Sesquiterpenoid and triterpenoid biosynthesis	0	0	0.433854203492894			
+red	A. flavus	Carotenoid biosynthesis	0	2	0.433854203492894			
+red	A. flavus	Biosynthesis of siderophore group nonribosomal peptides	0	2	0.433854203492894			
+red	A. flavus	Indole alkaloid biosynthesis	0	2	0.433854203492894			
+red	A. flavus	Caffeine metabolism	0	0	0.433854203492894			
+red	A. flavus	Penicillin and cephalosporin biosynthesis	0	3	0.433854203492894			
+red	A. flavus	Carbapenem biosynthesis	0	1	0.433854203492894			
+red	A. flavus	Monobactam biosynthesis	0	0	0.433854203492894			
+red	A. flavus	Staurosporine biosynthesis	0	0	0.433854203492894			
+red	A. flavus	Biosynthesis of various plant secondary metabolites	0	3	0.433854203492894			
+red	A. flavus	Biosynthesis of various other secondary metabolites	0	5	0.433854203492894			
+red	A. flavus	Atrazine degradation	0	0	0.433854203492894			
+red	A. flavus	Aminoacyl-tRNA biosynthesis	0	11	0.433854203492894			
+red	F. oxysporum	Biosynthesis of various siderophores	2	2	0.0062916011291549	E198,E116	C23203,C23207	Triacetylfusarinine C$N5-Anhydromevalonyl-N5-hydroxy-L-ornithine
+red	F. oxysporum	Tyrosine metabolism	4	12	0.0319371673211737	E16,E17,E28,E128	C05584,C00544/C01161/C05577,C00588/C05594,C00788/C05589	3-Methoxy-4-hydroxymandelate$Homogentisate/3,4-Dihydroxyphenylacetate/3,4-Dihydroxymandelaldehyde$Choline phosphate/3-Methoxy-4-hydroxyphenylethyleneglycol$L-Adrenaline/L-Normetanephrine
+red	F. oxysporum	Pantothenate and CoA biosynthesis	3	9	0.0534369433651732	E219,E220,E221	,,	$$
+red	F. oxysporum	Fructose and mannose metabolism	2	6	0.0899157300444787	E174,E51	,	$
+red	F. oxysporum	Taurine and hypotaurine metabolism	2	6	0.0899157300444787	E156,E157	,	$
+red	F. oxysporum	Aflatoxin biosynthesis	1	2	0.115738377725232	E218		
+red	F. oxysporum	Galactose metabolism	2	7	0.1272070082603306	E31,E51	,	$
+red	F. oxysporum	Cutin, suberine and wax biosynthesis	2	7	0.1272070082603306	E236,E239	,	$
+red	F. oxysporum	Valine, leucine and isoleucine degradation	2	8	0.1656441078738763	E19,E119	,	$
+red	F. oxysporum	Glycine, serine and threonine metabolism	1	3	0.1820397704190581	E19		
+red	F. oxysporum	Cyanoamino acid metabolism	1	3	0.1820397704190581	E108		
+red	F. oxysporum	One carbon pool by folate	1	3	0.1820397704190581	E19		
+red	F. oxysporum	Valine, leucine and isoleucine biosynthesis	2	9	0.2014458182727263	E120,E119	,	$
+red	F. oxysporum	Sphingolipid metabolism	4	23	0.2544765158696264	E276,E282,E28,E250	,,C00588/C05594,	$$Choline phosphate/3-Methoxy-4-hydroxyphenylethyleneglycol$
+red	F. oxysporum	2-Oxocarboxylic acid metabolism	3	18	0.2850282809554067	E120,E119,E19	,,	$$
+red	F. oxysporum	Butanoate metabolism	1	5	0.2861428526786179	E19		
+red	F. oxysporum	beta-Alanine metabolism	1	5	0.2861428526786179	E19		
+red	F. oxysporum	Purine metabolism	2	13	0.3256736908990531	E217,E84	,	$
+red	F. oxysporum	Pyruvate metabolism	1	6	0.3260591035510047	E120		
+red	F. oxysporum	Glycerophospholipid metabolism	1	6	0.3260591035510047	E28	C00588/C05594	Choline phosphate/3-Methoxy-4-hydroxyphenylethyleneglycol
+red	F. oxysporum	Alanine, aspartate and glutamate metabolism	1	6	0.3260591035510047	E19		
+red	F. oxysporum	Starch and sucrose metabolism	1	7	0.3539025635149634	E31		
+red	F. oxysporum	Cysteine and methionine metabolism	1	8	0.3763294132352788	E19		
+red	F. oxysporum	Arginine and proline metabolism	1	9	0.3913813397777106	E19		
+red	F. oxysporum	Ubiquinone and other terpenoid-quinone biosynthesis	1	9	0.3913813397777106	E17	C00544/C01161/C05577	Homogentisate/3,4-Dihydroxyphenylacetate/3,4-Dihydroxymandelaldehyde
+red	F. oxysporum	Nucleotide metabolism	1	10	0.4032041332902782	E84		
+red	F. oxysporum	Lipoic acid metabolism	1	10	0.4032041332902782	E119		
+red	F. oxysporum	Biosynthesis of amino acids	2	22	0.4208914490474058	E120,E119	,	$
+red	F. oxysporum	Biosynthesis of cofactors	1	29	0.4331517380027291	E17	C00544/C01161/C05577	Homogentisate/3,4-Dihydroxyphenylacetate/3,4-Dihydroxymandelaldehyde
+red	F. oxysporum	Carbon metabolism	0	6	0.4334329850730721			
+red	F. oxysporum	Fatty acid metabolism	0	5	0.4334329850730721			
+red	F. oxysporum	Biosynthesis of nucleotide sugars	0	2	0.4334329850730721			
+red	F. oxysporum	Nitrogen cycle	0	0	0.4334329850730721			
+red	F. oxysporum	Sulfur cycle	0	1	0.4334329850730721			
+red	F. oxysporum	Glycolysis / Gluconeogenesis	0	2	0.4334329850730721			
+red	F. oxysporum	Citrate cycle (TCA cycle)	0	3	0.4334329850730721			
+red	F. oxysporum	Pentose phosphate pathway	0	2	0.4334329850730721			
+red	F. oxysporum	Pentose and glucuronate interconversions	0	2	0.4334329850730721			
+red	F. oxysporum	Ascorbate and aldarate metabolism	0	3	0.4334329850730721			
+red	F. oxysporum	Glyoxylate and dicarboxylate metabolism	0	5	0.4334329850730721			
+red	F. oxysporum	Propanoate metabolism	0	4	0.4334329850730721			
+red	F. oxysporum	C5-Branched dibasic acid metabolism	0	2	0.4334329850730721			
+red	F. oxysporum	Inositol phosphate metabolism	0	1	0.4334329850730721			
+red	F. oxysporum	Carbon fixation by Calvin cycle	0	2	0.4334329850730721			
+red	F. oxysporum	Methane metabolism	0	4	0.4334329850730721			
+red	F. oxysporum	Nitrogen metabolism	0	4	0.4334329850730721			
+red	F. oxysporum	Sulfur metabolism	0	2	0.4334329850730721			
+red	F. oxysporum	Fatty acid biosynthesis	0	5	0.4334329850730721			
+red	F. oxysporum	Fatty acid elongation	0	4	0.4334329850730721			
+red	F. oxysporum	Fatty acid degradation	0	5	0.4334329850730721			
+red	F. oxysporum	Steroid biosynthesis	0	15	0.4334329850730721			
+red	F. oxysporum	Glycerolipid metabolism	0	1	0.4334329850730721			
+red	F. oxysporum	Ether lipid metabolism	0	2	0.4334329850730721			
+red	F. oxysporum	Arachidonic acid metabolism	0	1	0.4334329850730721			
+red	F. oxysporum	Linoleic acid metabolism	0	8	0.4334329850730721			
+red	F. oxysporum	alpha-Linolenic acid metabolism	0	4	0.4334329850730721			
+red	F. oxysporum	Biosynthesis of unsaturated fatty acids	0	4	0.4334329850730721			
+red	F. oxysporum	Pyrimidine metabolism	0	2	0.4334329850730721			
+red	F. oxysporum	Lysine biosynthesis	0	3	0.4334329850730721			
+red	F. oxysporum	Lysine degradation	0	4	0.4334329850730721			
+red	F. oxysporum	Arginine biosynthesis	0	3	0.4334329850730721			
+red	F. oxysporum	Histidine metabolism	0	1	0.4334329850730721			
+red	F. oxysporum	Phenylalanine metabolism	0	4	0.4334329850730721			
+red	F. oxysporum	Tryptophan metabolism	0	3	0.4334329850730721			
+red	F. oxysporum	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.4334329850730721			
+red	F. oxysporum	Phosphonate and phosphinate metabolism	0	2	0.4334329850730721			
+red	F. oxysporum	Selenocompound metabolism	0	2	0.4334329850730721			
+red	F. oxysporum	D-Amino acid metabolism	0	3	0.4334329850730721			
+red	F. oxysporum	Glutathione metabolism	0	7	0.4334329850730721			
+red	F. oxysporum	Amino sugar and nucleotide sugar metabolism	0	2	0.4334329850730721			
+red	F. oxysporum	Biosynthesis of various nucleotide sugars	0	1	0.4334329850730721			
+red	F. oxysporum	N-Glycan biosynthesis	0	2	0.4334329850730721			
+red	F. oxysporum	Various types of N-glycan biosynthesis	0	0	0.4334329850730721			
+red	F. oxysporum	Mannose type O-glycan biosynthesis	0	0	0.4334329850730721			
+red	F. oxysporum	Other types of O-glycan biosynthesis	0	0	0.4334329850730721			
+red	F. oxysporum	Glycosaminoglycan degradation	0	0	0.4334329850730721			
+red	F. oxysporum	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	0	5	0.4334329850730721			
+red	F. oxysporum	Glycosphingolipid biosynthesis	0	0	0.4334329850730721			
+red	F. oxysporum	Glycosphingolipid biosynthesis	0	0	0.4334329850730721			
+red	F. oxysporum	Thiamine metabolism	0	3	0.4334329850730721			
+red	F. oxysporum	Riboflavin metabolism	0	6	0.4334329850730721			
+red	F. oxysporum	Vitamin B6 metabolism	0	2	0.4334329850730721			
+red	F. oxysporum	Nicotinate and nicotinamide metabolism	0	5	0.4334329850730721			
+red	F. oxysporum	Biotin metabolism	0	4	0.4334329850730721			
+red	F. oxysporum	Folate biosynthesis	0	5	0.4334329850730721			
+red	F. oxysporum	Porphyrin metabolism	0	5	0.4334329850730721			
+red	F. oxysporum	Terpenoid backbone biosynthesis	0	3	0.4334329850730721			
+red	F. oxysporum	Sesquiterpenoid and triterpenoid biosynthesis	0	0	0.4334329850730721			
+red	F. oxysporum	Carotenoid biosynthesis	0	2	0.4334329850730721			
+red	F. oxysporum	Caffeine metabolism	0	0	0.4334329850730721			
+red	F. oxysporum	Penicillin and cephalosporin biosynthesis	0	0	0.4334329850730721			
+red	F. oxysporum	Carbapenem biosynthesis	0	1	0.4334329850730721			
+red	F. oxysporum	Monobactam biosynthesis	0	0	0.4334329850730721			
+red	F. oxysporum	Biosynthesis of various plant secondary metabolites	0	3	0.4334329850730721			
+red	F. oxysporum	Atrazine degradation	0	0	0.4334329850730721			
+red	F. oxysporum	Aminoacyl-tRNA biosynthesis	0	11	0.4334329850730721			
+red	F. verticillioides	Biosynthesis of various siderophores	2	2	0.0066938092468444	E199,E116	C23203,C23207	Triacetylfusarinine C$N5-Anhydromevalonyl-N5-hydroxy-L-ornithine
+red	F. verticillioides	Tyrosine metabolism	4	12	0.0306119325313007	E17,E28,E128,E16	C00544/C01161/C05577,C00588/C05594,C00788/C05589,C05584	Homogentisate/3,4-Dihydroxyphenylacetate/3,4-Dihydroxymandelaldehyde$Choline phosphate/3-Methoxy-4-hydroxyphenylethyleneglycol$L-Adrenaline/L-Normetanephrine$3-Methoxy-4-hydroxymandelate
+red	F. verticillioides	Pantothenate and CoA biosynthesis	3	9	0.0530198671442128	E222,E221,E220	,,	$$
+red	F. verticillioides	Fructose and mannose metabolism	2	6	0.090539892450077	E174,E51	,	$
+red	F. verticillioides	Taurine and hypotaurine metabolism	2	6	0.090539892450077	E157,E156	,	$
+red	F. verticillioides	Aflatoxin biosynthesis	1	2	0.1169375822695686	E219		
+red	F. verticillioides	Galactose metabolism	2	7	0.1268558484097101	E31,E51	,	$
+red	F. verticillioides	Cutin, suberine and wax biosynthesis	2	7	0.1268558484097101	E240,E237	,	$
+red	F. verticillioides	Valine, leucine and isoleucine degradation	2	8	0.1628350731114988	E19,E119	,	$
+red	F. verticillioides	Cyanoamino acid metabolism	1	3	0.1801002030591524	E108		
+red	F. verticillioides	Valine, leucine and isoleucine biosynthesis	2	9	0.1968959500413261	E120,E119	,	$
+red	F. verticillioides	Glycine, serine and threonine metabolism	1	4	0.2355690248058693	E19		
+red	F. verticillioides	One carbon pool by folate	1	4	0.2355690248058693	E19		
+red	F. verticillioides	Sphingolipid metabolism	4	23	0.2493648023999755	E251,E283,E28,E277	,,C00588/C05594,	$$Choline phosphate/3-Methoxy-4-hydroxyphenylethyleneglycol$
+red	F. verticillioides	2-Oxocarboxylic acid metabolism	3	18	0.2817114111080499	E120,E19,E119	,,	$$
+red	F. verticillioides	Butanoate metabolism	1	5	0.2833542514872297	E19		
+red	F. verticillioides	beta-Alanine metabolism	1	5	0.2833542514872297	E19		
+red	F. verticillioides	Purine metabolism	2	13	0.3215477393087825	E84,E218	,	$
+red	F. verticillioides	Pyruvate metabolism	1	6	0.3219865103417312	E120		
+red	F. verticillioides	Glycerophospholipid metabolism	1	6	0.3219865103417312	E28	C00588/C05594	Choline phosphate/3-Methoxy-4-hydroxyphenylethyleneglycol
+red	F. verticillioides	Alanine, aspartate and glutamate metabolism	1	6	0.3219865103417312	E19		
+red	F. verticillioides	Starch and sucrose metabolism	1	7	0.3497515331476209	E31		
+red	F. verticillioides	Cysteine and methionine metabolism	1	8	0.3722717115131478	E19		
+red	F. verticillioides	Arginine and proline metabolism	1	9	0.3871184987908286	E19		
+red	F. verticillioides	Ubiquinone and other terpenoid-quinone biosynthesis	1	9	0.3871184987908286	E17	C00544/C01161/C05577	Homogentisate/3,4-Dihydroxyphenylacetate/3,4-Dihydroxymandelaldehyde
+red	F. verticillioides	Nucleotide metabolism	1	10	0.398118386547076	E84		
+red	F. verticillioides	Lipoic acid metabolism	1	10	0.398118386547076	E119		
+red	F. verticillioides	Biosynthesis of amino acids	2	22	0.4161488148080122	E120,E119	,	$
+red	F. verticillioides	Biosynthesis of cofactors	1	29	0.4292609259089193	E17	C00544/C01161/C05577	Homogentisate/3,4-Dihydroxyphenylacetate/3,4-Dihydroxymandelaldehyde
+red	F. verticillioides	Carbon metabolism	0	6	0.429536433301701			
+red	F. verticillioides	Fatty acid metabolism	0	5	0.429536433301701			
+red	F. verticillioides	Biosynthesis of nucleotide sugars	0	2	0.429536433301701			
+red	F. verticillioides	Nitrogen cycle	0	0	0.429536433301701			
+red	F. verticillioides	Sulfur cycle	0	1	0.429536433301701			
+red	F. verticillioides	Glycolysis / Gluconeogenesis	0	2	0.429536433301701			
+red	F. verticillioides	Citrate cycle (TCA cycle)	0	3	0.429536433301701			
+red	F. verticillioides	Pentose phosphate pathway	0	2	0.429536433301701			
+red	F. verticillioides	Pentose and glucuronate interconversions	0	2	0.429536433301701			
+red	F. verticillioides	Ascorbate and aldarate metabolism	0	3	0.429536433301701			
+red	F. verticillioides	Glyoxylate and dicarboxylate metabolism	0	5	0.429536433301701			
+red	F. verticillioides	Propanoate metabolism	0	4	0.429536433301701			
+red	F. verticillioides	C5-Branched dibasic acid metabolism	0	2	0.429536433301701			
+red	F. verticillioides	Inositol phosphate metabolism	0	1	0.429536433301701			
+red	F. verticillioides	Carbon fixation by Calvin cycle	0	2	0.429536433301701			
+red	F. verticillioides	Methane metabolism	0	4	0.429536433301701			
+red	F. verticillioides	Nitrogen metabolism	0	4	0.429536433301701			
+red	F. verticillioides	Sulfur metabolism	0	2	0.429536433301701			
+red	F. verticillioides	Fatty acid biosynthesis	0	5	0.429536433301701			
+red	F. verticillioides	Fatty acid elongation	0	4	0.429536433301701			
+red	F. verticillioides	Fatty acid degradation	0	5	0.429536433301701			
+red	F. verticillioides	Steroid biosynthesis	0	15	0.429536433301701			
+red	F. verticillioides	Glycerolipid metabolism	0	1	0.429536433301701			
+red	F. verticillioides	Ether lipid metabolism	0	2	0.429536433301701			
+red	F. verticillioides	Arachidonic acid metabolism	0	1	0.429536433301701			
+red	F. verticillioides	Linoleic acid metabolism	0	8	0.429536433301701			
+red	F. verticillioides	alpha-Linolenic acid metabolism	0	4	0.429536433301701			
+red	F. verticillioides	Biosynthesis of unsaturated fatty acids	0	4	0.429536433301701			
+red	F. verticillioides	Pyrimidine metabolism	0	2	0.429536433301701			
+red	F. verticillioides	Lysine biosynthesis	0	3	0.429536433301701			
+red	F. verticillioides	Lysine degradation	0	4	0.429536433301701			
+red	F. verticillioides	Arginine biosynthesis	0	3	0.429536433301701			
+red	F. verticillioides	Histidine metabolism	0	1	0.429536433301701			
+red	F. verticillioides	Phenylalanine metabolism	0	4	0.429536433301701			
+red	F. verticillioides	Tryptophan metabolism	0	3	0.429536433301701			
+red	F. verticillioides	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.429536433301701			
+red	F. verticillioides	Phosphonate and phosphinate metabolism	0	2	0.429536433301701			
+red	F. verticillioides	Selenocompound metabolism	0	2	0.429536433301701			
+red	F. verticillioides	D-Amino acid metabolism	0	3	0.429536433301701			
+red	F. verticillioides	Glutathione metabolism	0	7	0.429536433301701			
+red	F. verticillioides	Amino sugar and nucleotide sugar metabolism	0	2	0.429536433301701			
+red	F. verticillioides	Biosynthesis of various nucleotide sugars	0	1	0.429536433301701			
+red	F. verticillioides	N-Glycan biosynthesis	0	2	0.429536433301701			
+red	F. verticillioides	Various types of N-glycan biosynthesis	0	0	0.429536433301701			
+red	F. verticillioides	Mannose type O-glycan biosynthesis	0	0	0.429536433301701			
+red	F. verticillioides	Other types of O-glycan biosynthesis	0	0	0.429536433301701			
+red	F. verticillioides	Glycosaminoglycan degradation	0	0	0.429536433301701			
+red	F. verticillioides	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	0	5	0.429536433301701			
+red	F. verticillioides	Glycosphingolipid biosynthesis	0	0	0.429536433301701			
+red	F. verticillioides	Glycosphingolipid biosynthesis	0	0	0.429536433301701			
+red	F. verticillioides	Thiamine metabolism	0	3	0.429536433301701			
+red	F. verticillioides	Riboflavin metabolism	0	6	0.429536433301701			
+red	F. verticillioides	Vitamin B6 metabolism	0	2	0.429536433301701			
+red	F. verticillioides	Nicotinate and nicotinamide metabolism	0	5	0.429536433301701			
+red	F. verticillioides	Biotin metabolism	0	4	0.429536433301701			
+red	F. verticillioides	Folate biosynthesis	0	5	0.429536433301701			
+red	F. verticillioides	Porphyrin metabolism	0	5	0.429536433301701			
+red	F. verticillioides	Terpenoid backbone biosynthesis	0	3	0.429536433301701			
+red	F. verticillioides	Sesquiterpenoid and triterpenoid biosynthesis	0	0	0.429536433301701			
+red	F. verticillioides	Diterpenoid biosynthesis	0	1	0.429536433301701			
+red	F. verticillioides	Carotenoid biosynthesis	0	2	0.429536433301701			
+red	F. verticillioides	Caffeine metabolism	0	0	0.429536433301701			
+red	F. verticillioides	Penicillin and cephalosporin biosynthesis	0	0	0.429536433301701			
+red	F. verticillioides	Carbapenem biosynthesis	0	1	0.429536433301701			
+red	F. verticillioides	Monobactam biosynthesis	0	0	0.429536433301701			
+red	F. verticillioides	Staurosporine biosynthesis	0	0	0.429536433301701			
+red	F. verticillioides	Biosynthesis of various plant secondary metabolites	0	3	0.429536433301701			
+red	F. verticillioides	Atrazine degradation	0	0	0.429536433301701			
+red	F. verticillioides	Aminoacyl-tRNA biosynthesis	0	11	0.429536433301701			
+red	cowpea (plant control)	Isoflavonoid biosynthesis	25	42	9.345707049466828e-06	E228,E227,E222,E225,E414,E223,E231,E416,E224,E232,E322,E363,E242,E234,E323,E334,E350,E366,E407,E364,E115,E365,E113,E226,E114	C10216,C10216,C08650/C09762/C09827/C16404,C08650/C09762/C09827/C16404,C10503,C08650/C09762/C09827/C16404,C05844/C10208/C12123,C10503,C08650/C09762/C09827/C16404,C05844/C10208/C12123,C01514/C05903/C12134,C00858/C12125,C00974/C01378/C05631/C12631/C15525/C16233,C10208/C12123,C01514/C05903/C12134,C00814/C01562/C02920/C10502/C10521/C14536,C00786/C16190,C00858/C12125,C04293/C10520/C12135/C16227/C16228,C00858/C12125,C09126,C00858/C12125,C09126,C10216,C09126	Daidzin$Daidzin$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Medicarpin$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Medicarpin$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Luteolin/Kaempferol/2'-Hydroxygenistein$Formononetin/Isoformononetin$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$Daidzein/7,4'-Dihydroxyflavone$Luteolin/Kaempferol/2'-Hydroxygenistein$Biochanin A/Calycosin/2'-Hydroxyformononetin/(-)-Maackiain/Prunetin/Glycitein$(-)-Vestitone/2,7-Dihydroxy-4'-methoxyisoflavanone$Formononetin/Isoformononetin$Chrysoeriol/Pratensein/2'-Hydroxybiochanin A/(+)-Sophorol/(-)-Sophorol$Formononetin/Isoformononetin$Genistin$Formononetin/Isoformononetin$Genistin$Daidzin$Genistin
+red	cowpea (plant control)	Flavonoid biosynthesis	16	43	0.0009719535331445	E231,E142,E224,E232,E172,E332,E222,E454,E322,E166,E225,E242,E234,E323,E331,E223	C05844/C10208/C12123,C03648/C05907/C06562/C09727/C09736,C08650/C09762/C09827/C16404,C05844/C10208/C12123,C01604,C16405,C08650/C09762/C09827/C16404,C00774/C09320/C12124/C12128/C16415,C01514/C05903/C12134,C00852/C01527,C08650/C09762/C09827/C16404,C00974/C01378/C05631/C12631/C15525/C16233,C10208/C12123,C01514/C05903/C12134,C16405,C08650/C09762/C09827/C16404	5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$cis-3,4-Leucopelargonidin/Luteoforol/(+)-Catechin/(-)-Epicatechin/Fisetinidol-4beta-ol$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Phlorizin$Homoeriodictyol chalcone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Phloretin/Afzelechin/Apiforol/(-)-Epiafzelechin/5-Deoxyleucopelargonidin$Luteolin/Kaempferol/2'-Hydroxygenistein$Chlorogenate/Scopolin$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$Daidzein/7,4'-Dihydroxyflavone$Luteolin/Kaempferol/2'-Hydroxygenistein$Homoeriodictyol chalcone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone
+red	cowpea (plant control)	Pantothenate and CoA biosynthesis	3	9	0.1061391949607947	E413,E411,E412	,,	$$
+red	cowpea (plant control)	Glucosinolate metabolism	3	10	0.140699619629723	E352,E268,E178	,,	$$
+red	cowpea (plant control)	Fructose and mannose metabolism	2	6	0.154512574648835	E287,E64	,	$
+red	cowpea (plant control)	Taurine and hypotaurine metabolism	2	6	0.154512574648835	E232,E231	C05844/C10208/C12123,C05844/C10208/C12123	5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone
+red	cowpea (plant control)	Pyrimidine metabolism	1	2	0.1632975392753339	E23		
+red	cowpea (plant control)	Stilbenoid, diarylheptanoid and gingerol biosynthesis	1	2	0.1632975392753339	E166	C00852/C01527	Chlorogenate/Scopolin
+red	cowpea (plant control)	Flavone and flavonol biosynthesis	6	25	0.170989056177045	E219,E322,E199,E323,E198,E407	,C01514/C05903/C12134,,C01514/C05903/C12134,,C04293/C10520/C12135/C16227/C16228	$Luteolin/Kaempferol/2'-Hydroxygenistein$$Luteolin/Kaempferol/2'-Hydroxygenistein$$Chrysoeriol/Pratensein/2'-Hydroxybiochanin A/(+)-Sophorol/(-)-Sophorol
+red	cowpea (plant control)	Galactose metabolism	2	7	0.1981009523275483	E37,E64	,	$
+red	cowpea (plant control)	2-Oxocarboxylic acid metabolism	5	22	0.2152129419351221	E268,E23,E178,E179,E352	,,,,	$$$$
+red	cowpea (plant control)	Cyanoamino acid metabolism	1	3	0.2364183512303623	E153		
+red	cowpea (plant control)	Lipoic acid metabolism	1	3	0.2364183512303623	E178		
+red	cowpea (plant control)	Cutin, suberine and wax biosynthesis	6	28	0.2404650423827814	E507,E447,E444,E554,E426,E473	,,,,,	$$$$$
+red	cowpea (plant control)	Valine, leucine and isoleucine degradation	2	8	0.2404837337968804	E23,E178	,	$
+red	cowpea (plant control)	Biosynthesis of various plant secondary metabolites	3	14	0.2744740703357912	E481,E166,E20	,C00852/C01527,	$Chlorogenate/Scopolin$
+red	cowpea (plant control)	Valine, leucine and isoleucine biosynthesis	2	9	0.2836889374865655	E179,E178	,	$
+red	cowpea (plant control)	Pyruvate metabolism	1	4	0.3021934374445099	E179		
+red	cowpea (plant control)	beta-Alanine metabolism	1	4	0.3021934374445099	E23		
+red	cowpea (plant control)	Amino sugar and nucleotide sugar metabolism	1	4	0.3021934374445099	E287		
+red	cowpea (plant control)	Biosynthesis of nucleotide sugars	1	5	0.3519593274829207	E287		
+red	cowpea (plant control)	Butanoate metabolism	1	5	0.3519593274829207	E23		
+red	cowpea (plant control)	Glycerophospholipid metabolism	1	5	0.3519593274829207	E32		
+red	cowpea (plant control)	Tyrosine metabolism	1	5	0.3519593274829207	E17		
+red	cowpea (plant control)	Phenylpropanoid biosynthesis	3	17	0.3612676517041897	E57,E54,E166	,,C00852/C01527	$$Chlorogenate/Scopolin
+red	cowpea (plant control)	Alanine, aspartate and glutamate metabolism	1	6	0.3853795758918141	E23		
+red	cowpea (plant control)	Sphingolipid metabolism	3	19	0.3985009485892655	E529,E519,E470	,,	$$
+red	cowpea (plant control)	Purine metabolism	2	13	0.4006504612106429	E116,E410	,	$
+red	cowpea (plant control)	Starch and sucrose metabolism	1	7	0.4098746740684666	E37		
+red	cowpea (plant control)	Zeatin biosynthesis	1	7	0.4098746740684666	E197		
+red	cowpea (plant control)	Porphyrin metabolism	1	8	0.4289025336211811	E93		
+red	cowpea (plant control)	Arginine and proline metabolism	1	9	0.4424164260147101	E23		
+red	cowpea (plant control)	Nucleotide metabolism	1	10	0.4509397108438239	E116		
+red	cowpea (plant control)	Cysteine and methionine metabolism	1	10	0.4509397108438239	E23		
+red	cowpea (plant control)	Biosynthesis of amino acids	2	20	0.4626498817768058	E179,E178	,	$
+red	cowpea (plant control)	Fatty acid biosynthesis	1	13	0.4659395706582181	E505		
+red	cowpea (plant control)	Steroid biosynthesis	1	18	0.476546948159363	E481		
+red	cowpea (plant control)	Diterpenoid biosynthesis	1	20	0.4778553471462883	E530		
+red	cowpea (plant control)	alpha-Linolenic acid metabolism	1	22	0.4786871150736909	E377		
+red	cowpea (plant control)	Brassinosteroid biosynthesis	2	34	0.4792385117896094	E440,E479	,	$
+red	cowpea (plant control)	Ubiquinone and other terpenoid-quinone biosynthesis	1	26	0.4794534630517472	E17		
+red	cowpea (plant control)	Carbon metabolism	0	6	0.4797057971420828			
+red	cowpea (plant control)	Fatty acid metabolism	0	5	0.4797057971420828			
+red	cowpea (plant control)	Biosynthesis of cofactors	1	44	0.4797057971420828	E17		
+red	cowpea (plant control)	Nitrogen cycle	0	0	0.4797057971420828			
+red	cowpea (plant control)	Sulfur cycle	0	2	0.4797057971420828			
+red	cowpea (plant control)	Glycolysis / Gluconeogenesis	0	2	0.4797057971420828			
+red	cowpea (plant control)	Citrate cycle (TCA cycle)	0	3	0.4797057971420828			
+red	cowpea (plant control)	Pentose phosphate pathway	0	2	0.4797057971420828			
+red	cowpea (plant control)	Pentose and glucuronate interconversions	0	1	0.4797057971420828			
+red	cowpea (plant control)	Ascorbate and aldarate metabolism	0	2	0.4797057971420828			
+red	cowpea (plant control)	Glyoxylate and dicarboxylate metabolism	0	5	0.4797057971420828			
+red	cowpea (plant control)	Propanoate metabolism	0	3	0.4797057971420828			
+red	cowpea (plant control)	C5-Branched dibasic acid metabolism	0	1	0.4797057971420828			
+red	cowpea (plant control)	Inositol phosphate metabolism	0	1	0.4797057971420828			
+red	cowpea (plant control)	Sulfoquinovose metabolism	0	1	0.4797057971420828			
+red	cowpea (plant control)	Carbon fixation by Calvin cycle	0	3	0.4797057971420828			
+red	cowpea (plant control)	Nitrogen metabolism	0	1	0.4797057971420828			
+red	cowpea (plant control)	Sulfur metabolism	0	2	0.4797057971420828			
+red	cowpea (plant control)	Fatty acid elongation	0	4	0.4797057971420828			
+red	cowpea (plant control)	Fatty acid degradation	0	5	0.4797057971420828			
+red	cowpea (plant control)	Glycerolipid metabolism	0	1	0.4797057971420828			
+red	cowpea (plant control)	Ether lipid metabolism	0	2	0.4797057971420828			
+red	cowpea (plant control)	Arachidonic acid metabolism	0	3	0.4797057971420828			
+red	cowpea (plant control)	Linoleic acid metabolism	0	8	0.4797057971420828			
+red	cowpea (plant control)	Biosynthesis of unsaturated fatty acids	0	17	0.4797057971420828			
+red	cowpea (plant control)	Glycine, serine and threonine metabolism	0	3	0.4797057971420828			
+red	cowpea (plant control)	Lysine biosynthesis	0	1	0.4797057971420828			
+red	cowpea (plant control)	Lysine degradation	0	3	0.4797057971420828			
+red	cowpea (plant control)	Arginine biosynthesis	0	3	0.4797057971420828			
+red	cowpea (plant control)	Histidine metabolism	0	1	0.4797057971420828			
+red	cowpea (plant control)	Phenylalanine metabolism	0	4	0.4797057971420828			
+red	cowpea (plant control)	Tryptophan metabolism	0	4	0.4797057971420828			
+red	cowpea (plant control)	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.4797057971420828			
+red	cowpea (plant control)	Phosphonate and phosphinate metabolism	0	0	0.4797057971420828			
+red	cowpea (plant control)	Selenocompound metabolism	0	1	0.4797057971420828			
+red	cowpea (plant control)	D-Amino acid metabolism	0	0	0.4797057971420828			
+red	cowpea (plant control)	Glutathione metabolism	0	7	0.4797057971420828			
+red	cowpea (plant control)	Biosynthesis of various nucleotide sugars	0	2	0.4797057971420828			
+red	cowpea (plant control)	N-Glycan biosynthesis	0	2	0.4797057971420828			
+red	cowpea (plant control)	Various types of N-glycan biosynthesis	0	0	0.4797057971420828			
+red	cowpea (plant control)	Other types of O-glycan biosynthesis	0	0	0.4797057971420828			
+red	cowpea (plant control)	Glycosaminoglycan degradation	0	0	0.4797057971420828			
+red	cowpea (plant control)	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	0	5	0.4797057971420828			
+red	cowpea (plant control)	Glycosphingolipid biosynthesis	0	0	0.4797057971420828			
+red	cowpea (plant control)	Glycosphingolipid biosynthesis	0	0	0.4797057971420828			
+red	cowpea (plant control)	Glycosphingolipid biosynthesis	0	0	0.4797057971420828			
+red	cowpea (plant control)	Lipopolysaccharide biosynthesis	0	0	0.4797057971420828			
+red	cowpea (plant control)	Thiamine metabolism	0	6	0.4797057971420828			
+red	cowpea (plant control)	Riboflavin metabolism	0	5	0.4797057971420828			
+red	cowpea (plant control)	Vitamin B6 metabolism	0	2	0.4797057971420828			
+red	cowpea (plant control)	Nicotinate and nicotinamide metabolism	0	5	0.4797057971420828			
+red	cowpea (plant control)	Biotin metabolism	0	4	0.4797057971420828			
+red	cowpea (plant control)	Folate biosynthesis	0	5	0.4797057971420828			
+red	cowpea (plant control)	One carbon pool by folate	0	3	0.4797057971420828			
+red	cowpea (plant control)	Terpenoid backbone biosynthesis	0	4	0.4797057971420828			
+red	cowpea (plant control)	Monoterpenoid biosynthesis	0	2	0.4797057971420828			
+red	cowpea (plant control)	Sesquiterpenoid and triterpenoid biosynthesis	0	1	0.4797057971420828			
+red	cowpea (plant control)	Carotenoid biosynthesis	0	14	0.4797057971420828			
+red	cowpea (plant control)	Anthocyanin biosynthesis	0	1	0.4797057971420828			
+red	cowpea (plant control)	Indole alkaloid biosynthesis	0	2	0.4797057971420828			
+red	cowpea (plant control)	Isoquinoline alkaloid biosynthesis	0	3	0.4797057971420828			
+red	cowpea (plant control)	Tropane, piperidine and pyridine alkaloid biosynthesis	0	7	0.4797057971420828			
+red	cowpea (plant control)	Caffeine metabolism	0	0	0.4797057971420828			
+red	cowpea (plant control)	Betalain biosynthesis	0	0	0.4797057971420828			
+red	cowpea (plant control)	Monobactam biosynthesis	0	0	0.4797057971420828			
+red	cowpea (plant control)	Aminoacyl-tRNA biosynthesis	0	11	0.4797057971420828			
+cream	A. flavus	Aflatoxin biosynthesis	7	9	0.0007979717376592	E152,E243,E33,E244,E151,E236,E272	C20453,C06800/C20444,C20500/C20501,C20499,C20453,C16753,C03686	Norsolorinic acid anthrone$Aflatoxin B1/Dihydrodemethylsterigmatocystin$(1'S,5'S)-5'-Hydroxyaverantin/(1'S,5'R)-5'-Hydroxyaverantin$(1'S)-Averantin$Norsolorinic acid anthrone$Aflatoxin B2$O-Methylsterigmatocystin
+cream	A. flavus	Fatty acid elongation	4	4	0.0015555398430318	E286,E285,E284,E287	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	A. flavus	Biosynthesis of unsaturated fatty acids	4	4	0.0015555398430318	E286,E285,E284,E287	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	A. flavus	Taurine and hypotaurine metabolism	5	6	0.0022221997757598	E164,E165,E163,E166,E167	C05844,C05844,C05844,C05844,C05844	5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine
+cream	A. flavus	Fatty acid metabolism	4	5	0.0076160846860132	E286,E285,E284,E287	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	A. flavus	Fatty acid biosynthesis	4	5	0.0076160846860132	E286,E285,E284,E287	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	A. flavus	Fatty acid degradation	4	5	0.0076160846860132	E286,E285,E284,E287	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	A. flavus	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	4	5	0.0076160846860132	E286,E285,E284,E287	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	A. flavus	alpha-Linolenic acid metabolism	6	13	0.0666558923647235	E288,E291,E228,E289,E290,E230	,,,,,	$$$$$
+cream	A. flavus	One carbon pool by folate	2	4	0.1642912697851536	E44,E19	,	$
+cream	A. flavus	Linoleic acid metabolism	3	8	0.2528358299411117	E256,E219,E259	,,	$$
+cream	A. flavus	Cysteine and methionine metabolism	3	8	0.2528358299411117	E44,E19,E120	,,	$$
+cream	A. flavus	Ether lipid metabolism	1	2	0.2769770002323208	E320		
+cream	A. flavus	Indole diterpene alkaloid biosynthesis	1	2	0.2769770002323208	E310		
+cream	A. flavus	Biosynthesis of various siderophores	1	2	0.2769770002323208	E220		
+cream	A. flavus	Arginine and proline metabolism	3	9	0.309047383359764	E22,E19,E120	,,	$$
+cream	A. flavus	Pantothenate and CoA biosynthesis	3	9	0.309047383359764	E246,E245,E247	,,	$$
+cream	A. flavus	Fructose and mannose metabolism	2	6	0.3321582610276664	E186,E54	,	$
+cream	A. flavus	Riboflavin metabolism	2	6	0.3321582610276664	E155,E97	,	$
+cream	A. flavus	Cyanoamino acid metabolism	1	3	0.3768042747042959	E111		
+cream	A. flavus	D-Amino acid metabolism	1	3	0.3768042747042959	E22		
+cream	A. flavus	Biosynthesis of various plant secondary metabolites	1	3	0.3768042747042959	E44		
+cream	A. flavus	Galactose metabolism	2	7	0.3996626296704074	E31,E54	,	$
+cream	A. flavus	Nitrogen metabolism	1	4	0.4530055251967151	E155		
+cream	A. flavus	Glycine, serine and threonine metabolism	1	4	0.4530055251967151	E19		
+cream	A. flavus	Biotin metabolism	1	4	0.4530055251967151	E44		
+cream	A. flavus	Terpenoid backbone biosynthesis	1	4	0.4530055251967151	E7		
+cream	A. flavus	Sphingolipid metabolism	6	23	0.4686114281673922	E292,E297,E265,E277,E283,E281	,,,,,	$$$$$
+cream	A. flavus	Butanoate metabolism	1	5	0.4965404389854648	E19		
+cream	A. flavus	beta-Alanine metabolism	1	5	0.4965404389854648	E19		
+cream	A. flavus	Folate biosynthesis	1	5	0.4965404389854648	E44		
+cream	A. flavus	Biosynthesis of various other secondary metabolites	1	5	0.4965404389854648	E153		
+cream	A. flavus	Lipoic acid metabolism	2	10	0.5108231229987575	E44,E93	,	$
+cream	A. flavus	Glycerophospholipid metabolism	1	6	0.5204391874829547	E120		
+cream	A. flavus	Alanine, aspartate and glutamate metabolism	1	6	0.5204391874829547	E19		
+cream	A. flavus	Aminoacyl-tRNA biosynthesis	2	11	0.5267623559357987	E22,E44	,	$
+cream	A. flavus	Starch and sucrose metabolism	1	7	0.5346107615074596	E31		
+cream	A. flavus	Glutathione metabolism	1	7	0.5346107615074596	E120		
+cream	A. flavus	Valine, leucine and isoleucine degradation	1	8	0.5429137079423441	E19		
+cream	A. flavus	Purine metabolism	2	13	0.5431662306441349	E87,E242	,	$
+cream	A. flavus	Valine, leucine and isoleucine biosynthesis	1	9	0.5469540711709983	E147		
+cream	A. flavus	Nucleotide metabolism	1	10	0.549347986383976	E87		
+cream	A. flavus	2-Oxocarboxylic acid metabolism	2	18	0.5514893788951627	E147,E19	,	$
+cream	A. flavus	Biosynthesis of amino acids	2	22	0.5523075524489651	E22,E44	,	$
+cream	A. flavus	Biosynthesis of cofactors	2	26	0.5525196715184695	E44,E97	,	$
+cream	A. flavus	Carbon metabolism	0	6	0.5526105796911143			
+cream	A. flavus	Biosynthesis of nucleotide sugars	0	2	0.5526105796911143			
+cream	A. flavus	Nitrogen cycle	0	0	0.5526105796911143			
+cream	A. flavus	Sulfur cycle	0	1	0.5526105796911143			
+cream	A. flavus	Glycolysis / Gluconeogenesis	0	2	0.5526105796911143			
+cream	A. flavus	Citrate cycle (TCA cycle)	0	3	0.5526105796911143			
+cream	A. flavus	Pentose phosphate pathway	0	2	0.5526105796911143			
+cream	A. flavus	Pentose and glucuronate interconversions	0	2	0.5526105796911143			
+cream	A. flavus	Ascorbate and aldarate metabolism	0	2	0.5526105796911143			
+cream	A. flavus	Pyruvate metabolism	0	6	0.5526105796911143			
+cream	A. flavus	Glyoxylate and dicarboxylate metabolism	0	5	0.5526105796911143			
+cream	A. flavus	Propanoate metabolism	0	4	0.5526105796911143			
+cream	A. flavus	C5-Branched dibasic acid metabolism	0	3	0.5526105796911143			
+cream	A. flavus	Inositol phosphate metabolism	0	1	0.5526105796911143			
+cream	A. flavus	Carbon fixation by Calvin cycle	0	2	0.5526105796911143			
+cream	A. flavus	Methane metabolism	0	4	0.5526105796911143			
+cream	A. flavus	Sulfur metabolism	0	2	0.5526105796911143			
+cream	A. flavus	Steroid biosynthesis	0	9	0.5526105796911143			
+cream	A. flavus	Glycerolipid metabolism	0	1	0.5526105796911143			
+cream	A. flavus	Arachidonic acid metabolism	0	0	0.5526105796911143			
+cream	A. flavus	Pyrimidine metabolism	0	1	0.5526105796911143			
+cream	A. flavus	Lysine biosynthesis	0	3	0.5526105796911143			
+cream	A. flavus	Lysine degradation	0	4	0.5526105796911143			
+cream	A. flavus	Arginine biosynthesis	0	3	0.5526105796911143			
+cream	A. flavus	Histidine metabolism	0	1	0.5526105796911143			
+cream	A. flavus	Tyrosine metabolism	0	12	0.5526105796911143			
+cream	A. flavus	Phenylalanine metabolism	0	4	0.5526105796911143			
+cream	A. flavus	Tryptophan metabolism	0	3	0.5526105796911143			
+cream	A. flavus	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.5526105796911143			
+cream	A. flavus	Phosphonate and phosphinate metabolism	0	2	0.5526105796911143			
+cream	A. flavus	Selenocompound metabolism	0	2	0.5526105796911143			
+cream	A. flavus	Amino sugar and nucleotide sugar metabolism	0	2	0.5526105796911143			
+cream	A. flavus	Biosynthesis of various nucleotide sugars	0	1	0.5526105796911143			
+cream	A. flavus	N-Glycan biosynthesis	0	2	0.5526105796911143			
+cream	A. flavus	Various types of N-glycan biosynthesis	0	0	0.5526105796911143			
+cream	A. flavus	Mannose type O-glycan biosynthesis	0	0	0.5526105796911143			
+cream	A. flavus	Other types of O-glycan biosynthesis	0	0	0.5526105796911143			
+cream	A. flavus	Glycosaminoglycan degradation	0	0	0.5526105796911143			
+cream	A. flavus	Glycosphingolipid biosynthesis	0	0	0.5526105796911143			
+cream	A. flavus	Thiamine metabolism	0	3	0.5526105796911143			
+cream	A. flavus	Vitamin B6 metabolism	0	2	0.5526105796911143			
+cream	A. flavus	Nicotinate and nicotinamide metabolism	0	5	0.5526105796911143			
+cream	A. flavus	Porphyrin metabolism	0	5	0.5526105796911143			
+cream	A. flavus	Ubiquinone and other terpenoid-quinone biosynthesis	0	7	0.5526105796911143			
+cream	A. flavus	Sesquiterpenoid and triterpenoid biosynthesis	0	0	0.5526105796911143			
+cream	A. flavus	Carotenoid biosynthesis	0	2	0.5526105796911143			
+cream	A. flavus	Biosynthesis of siderophore group nonribosomal peptides	0	2	0.5526105796911143			
+cream	A. flavus	Indole alkaloid biosynthesis	0	2	0.5526105796911143			
+cream	A. flavus	Caffeine metabolism	0	0	0.5526105796911143			
+cream	A. flavus	Penicillin and cephalosporin biosynthesis	0	3	0.5526105796911143			
+cream	A. flavus	Carbapenem biosynthesis	0	1	0.5526105796911143			
+cream	A. flavus	Monobactam biosynthesis	0	0	0.5526105796911143			
+cream	A. flavus	Staurosporine biosynthesis	0	0	0.5526105796911143			
+cream	A. flavus	Atrazine degradation	0	0	0.5526105796911143			
+cream	F. oxysporum	Fatty acid elongation	4	4	0.0011458213976937	E268,E271,E270,E269	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. oxysporum	alpha-Linolenic acid metabolism	4	4	0.0011458213976937	E273,E272,E275,E274	C06427,C06427,C06427,C06427	(9Z,12Z,15Z)-Octadecatrienoic acid$(9Z,12Z,15Z)-Octadecatrienoic acid$(9Z,12Z,15Z)-Octadecatrienoic acid$(9Z,12Z,15Z)-Octadecatrienoic acid
+cream	F. oxysporum	Biosynthesis of unsaturated fatty acids	4	4	0.0011458213976937	E268,E271,E270,E269	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. oxysporum	Taurine and hypotaurine metabolism	5	6	0.0016145665149321	E156,E154,E157,E158,E155	C05844,C05844,C05844,C05844,C05844	5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine
+cream	F. oxysporum	Cutin, suberine and wax biosynthesis	5	7	0.004937448568244	E267,E239,E238,E236,E204	C19620,C19418/C19616,C19418/C19616,C19418/C19616,C00712	9,10-Epoxy-18-hydroxystearate$9,10-Epoxystearate/18-Hydroxyoleate$9,10-Epoxystearate/18-Hydroxyoleate$9,10-Epoxystearate/18-Hydroxyoleate$(9Z)-Octadecenoic acid
+cream	F. oxysporum	Fatty acid metabolism	4	5	0.0054582764762867	E270,E271,E268,E269	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. oxysporum	Fatty acid biosynthesis	4	5	0.0054582764762867	E270,E271,E268,E269	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. oxysporum	Fatty acid degradation	4	5	0.0054582764762867	E270,E271,E268,E269	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. oxysporum	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	4	5	0.0054582764762867	E270,E271,E268,E269	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. oxysporum	One carbon pool by folate	2	3	0.0712700909365527	E19,E41	,	$
+cream	F. oxysporum	Linoleic acid metabolism	3	8	0.2006437432943406	E244,E197,E241	,,	$$
+cream	F. oxysporum	Cysteine and methionine metabolism	3	8	0.2006437432943406	E117,E19,E41	,,	$$
+cream	F. oxysporum	Ether lipid metabolism	1	2	0.2469974271101342	E300		
+cream	F. oxysporum	Aflatoxin biosynthesis	1	2	0.2469974271101342	E218		
+cream	F. oxysporum	Biosynthesis of various siderophores	1	2	0.2469974271101342	E198		
+cream	F. oxysporum	Arginine and proline metabolism	3	9	0.2649972396120874	E117,E19,E22	,,	$$
+cream	F. oxysporum	Pantothenate and CoA biosynthesis	3	9	0.2649972396120874	E221,E220,E219	,,	$$
+cream	F. oxysporum	Fructose and mannose metabolism	2	6	0.2930177810647806	E51,E174	,	$
+cream	F. oxysporum	Riboflavin metabolism	2	6	0.2930177810647806	E94,E146	,	$
+cream	F. oxysporum	Glycine, serine and threonine metabolism	1	3	0.3455901501026031	E19		
+cream	F. oxysporum	Cyanoamino acid metabolism	1	3	0.3455901501026031	E108		
+cream	F. oxysporum	D-Amino acid metabolism	1	3	0.3455901501026031	E22		
+cream	F. oxysporum	Terpenoid backbone biosynthesis	1	3	0.3455901501026031	E7		
+cream	F. oxysporum	Biosynthesis of various plant secondary metabolites	1	3	0.3455901501026031	E41		
+cream	F. oxysporum	Galactose metabolism	2	7	0.3531109050947386	E51,E31	,	$
+cream	F. oxysporum	Sphingolipid metabolism	6	23	0.4051416131081968	E276,E281,E260,E250,E266,E264	,,,,,	$$$$$
+cream	F. oxysporum	Nitrogen metabolism	1	4	0.4179018968552411	E146		
+cream	F. oxysporum	Biotin metabolism	1	4	0.4179018968552411	E41		
+cream	F. oxysporum	Butanoate metabolism	1	5	0.4676617951896334	E19		
+cream	F. oxysporum	beta-Alanine metabolism	1	5	0.4676617951896334	E19		
+cream	F. oxysporum	Folate biosynthesis	1	5	0.4676617951896334	E41		
+cream	F. oxysporum	Lipoic acid metabolism	2	10	0.4797033364235789	E90,E41	,	$
+cream	F. oxysporum	Glycerophospholipid metabolism	1	6	0.4962552473411735	E117		
+cream	F. oxysporum	Alanine, aspartate and glutamate metabolism	1	6	0.4962552473411735	E19		
+cream	F. oxysporum	Aminoacyl-tRNA biosynthesis	2	11	0.5003072884657451	E41,E22	,	$
+cream	F. oxysporum	Starch and sucrose metabolism	1	7	0.513380068957615	E31		
+cream	F. oxysporum	Glutathione metabolism	1	7	0.513380068957615	E117		
+cream	F. oxysporum	Purine metabolism	2	13	0.5225049739065218	E217,E84	,	$
+cream	F. oxysporum	Valine, leucine and isoleucine degradation	1	8	0.5243174550265102	E19		
+cream	F. oxysporum	Valine, leucine and isoleucine biosynthesis	1	9	0.5304840574577349	E143		
+cream	F. oxysporum	Nucleotide metabolism	1	10	0.5340361037905855	E84		
+cream	F. oxysporum	2-Oxocarboxylic acid metabolism	2	18	0.5376506494724014	E143,E19	,	$
+cream	F. oxysporum	Biosynthesis of amino acids	2	22	0.5396089624066416	E41,E22	,	$
+cream	F. oxysporum	Biosynthesis of cofactors	2	29	0.5400464578493974	E94,E41	,	$
+cream	F. oxysporum	Carbon metabolism	0	6	0.5400672909657191			
+cream	F. oxysporum	Biosynthesis of nucleotide sugars	0	2	0.5400672909657191			
+cream	F. oxysporum	Nitrogen cycle	0	0	0.5400672909657191			
+cream	F. oxysporum	Sulfur cycle	0	1	0.5400672909657191			
+cream	F. oxysporum	Glycolysis / Gluconeogenesis	0	2	0.5400672909657191			
+cream	F. oxysporum	Citrate cycle (TCA cycle)	0	3	0.5400672909657191			
+cream	F. oxysporum	Pentose phosphate pathway	0	2	0.5400672909657191			
+cream	F. oxysporum	Pentose and glucuronate interconversions	0	2	0.5400672909657191			
+cream	F. oxysporum	Ascorbate and aldarate metabolism	0	3	0.5400672909657191			
+cream	F. oxysporum	Pyruvate metabolism	0	6	0.5400672909657191			
+cream	F. oxysporum	Glyoxylate and dicarboxylate metabolism	0	5	0.5400672909657191			
+cream	F. oxysporum	Propanoate metabolism	0	4	0.5400672909657191			
+cream	F. oxysporum	C5-Branched dibasic acid metabolism	0	2	0.5400672909657191			
+cream	F. oxysporum	Inositol phosphate metabolism	0	1	0.5400672909657191			
+cream	F. oxysporum	Carbon fixation by Calvin cycle	0	2	0.5400672909657191			
+cream	F. oxysporum	Methane metabolism	0	4	0.5400672909657191			
+cream	F. oxysporum	Sulfur metabolism	0	2	0.5400672909657191			
+cream	F. oxysporum	Steroid biosynthesis	0	15	0.5400672909657191			
+cream	F. oxysporum	Glycerolipid metabolism	0	1	0.5400672909657191			
+cream	F. oxysporum	Arachidonic acid metabolism	0	1	0.5400672909657191			
+cream	F. oxysporum	Pyrimidine metabolism	0	2	0.5400672909657191			
+cream	F. oxysporum	Lysine biosynthesis	0	3	0.5400672909657191			
+cream	F. oxysporum	Lysine degradation	0	4	0.5400672909657191			
+cream	F. oxysporum	Arginine biosynthesis	0	3	0.5400672909657191			
+cream	F. oxysporum	Histidine metabolism	0	1	0.5400672909657191			
+cream	F. oxysporum	Tyrosine metabolism	0	12	0.5400672909657191			
+cream	F. oxysporum	Phenylalanine metabolism	0	4	0.5400672909657191			
+cream	F. oxysporum	Tryptophan metabolism	0	3	0.5400672909657191			
+cream	F. oxysporum	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.5400672909657191			
+cream	F. oxysporum	Phosphonate and phosphinate metabolism	0	2	0.5400672909657191			
+cream	F. oxysporum	Selenocompound metabolism	0	2	0.5400672909657191			
+cream	F. oxysporum	Amino sugar and nucleotide sugar metabolism	0	2	0.5400672909657191			
+cream	F. oxysporum	Biosynthesis of various nucleotide sugars	0	1	0.5400672909657191			
+cream	F. oxysporum	N-Glycan biosynthesis	0	2	0.5400672909657191			
+cream	F. oxysporum	Various types of N-glycan biosynthesis	0	0	0.5400672909657191			
+cream	F. oxysporum	Mannose type O-glycan biosynthesis	0	0	0.5400672909657191			
+cream	F. oxysporum	Other types of O-glycan biosynthesis	0	0	0.5400672909657191			
+cream	F. oxysporum	Glycosaminoglycan degradation	0	0	0.5400672909657191			
+cream	F. oxysporum	Glycosphingolipid biosynthesis	0	0	0.5400672909657191			
+cream	F. oxysporum	Glycosphingolipid biosynthesis	0	0	0.5400672909657191			
+cream	F. oxysporum	Thiamine metabolism	0	3	0.5400672909657191			
+cream	F. oxysporum	Vitamin B6 metabolism	0	2	0.5400672909657191			
+cream	F. oxysporum	Nicotinate and nicotinamide metabolism	0	5	0.5400672909657191			
+cream	F. oxysporum	Porphyrin metabolism	0	5	0.5400672909657191			
+cream	F. oxysporum	Ubiquinone and other terpenoid-quinone biosynthesis	0	9	0.5400672909657191			
+cream	F. oxysporum	Sesquiterpenoid and triterpenoid biosynthesis	0	0	0.5400672909657191			
+cream	F. oxysporum	Carotenoid biosynthesis	0	2	0.5400672909657191			
+cream	F. oxysporum	Caffeine metabolism	0	0	0.5400672909657191			
+cream	F. oxysporum	Penicillin and cephalosporin biosynthesis	0	0	0.5400672909657191			
+cream	F. oxysporum	Carbapenem biosynthesis	0	1	0.5400672909657191			
+cream	F. oxysporum	Monobactam biosynthesis	0	0	0.5400672909657191			
+cream	F. oxysporum	Atrazine degradation	0	0	0.5400672909657191			
+cream	F. verticillioides	Fatty acid elongation	4	4	0.0012857011663146	E269,E272,E271,E270	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. verticillioides	alpha-Linolenic acid metabolism	4	4	0.0012857011663146	E275,E276,E274,E273	C06427,C06427,C06427,C06427	(9Z,12Z,15Z)-Octadecatrienoic acid$(9Z,12Z,15Z)-Octadecatrienoic acid$(9Z,12Z,15Z)-Octadecatrienoic acid$(9Z,12Z,15Z)-Octadecatrienoic acid
+cream	F. verticillioides	Biosynthesis of unsaturated fatty acids	4	4	0.0012857011663146	E269,E272,E271,E270	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. verticillioides	Taurine and hypotaurine metabolism	5	6	0.0018061040193467	E156,E157,E154,E158,E155	C05844,C05844,C05844,C05844,C05844	5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine
+cream	F. verticillioides	Cutin, suberine and wax biosynthesis	5	7	0.0054489239905715	E239,E240,E237,E205,E268	C19418/C19616,C19418/C19616,C19418/C19616,C00712,C19620	9,10-Epoxystearate/18-Hydroxyoleate$9,10-Epoxystearate/18-Hydroxyoleate$9,10-Epoxystearate/18-Hydroxyoleate$(9Z)-Octadecenoic acid$9,10-Epoxy-18-hydroxystearate
+cream	F. verticillioides	Fatty acid metabolism	4	5	0.0061223865062601	E269,E272,E271,E270	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. verticillioides	Fatty acid biosynthesis	4	5	0.0061223865062601	E269,E272,E271,E270	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. verticillioides	Fatty acid degradation	4	5	0.0061223865062601	E269,E272,E271,E270	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. verticillioides	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	4	5	0.0061223865062601	E269,E272,E271,E270	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	F. verticillioides	One carbon pool by folate	2	4	0.1388251140294487	E41,E19	,	$
+cream	F. verticillioides	Linoleic acid metabolism	3	8	0.2067019724288527	E242,E245,E198	,,	$$
+cream	F. verticillioides	Cysteine and methionine metabolism	3	8	0.2067019724288527	E117,E41,E19	,,	$$
+cream	F. verticillioides	Ether lipid metabolism	1	2	0.2525892592932725	E301		
+cream	F. verticillioides	Aflatoxin biosynthesis	1	2	0.2525892592932725	E219		
+cream	F. verticillioides	Biosynthesis of various siderophores	1	2	0.2525892592932725	E199		
+cream	F. verticillioides	Arginine and proline metabolism	3	9	0.2655074948214814	E117,E22,E19	,,	$$
+cream	F. verticillioides	Pantothenate and CoA biosynthesis	3	9	0.2655074948214814	E220,E221,E222	,,	$$
+cream	F. verticillioides	Fructose and mannose metabolism	2	6	0.2920072244160774	E51,E174	,	$
+cream	F. verticillioides	Riboflavin metabolism	2	6	0.2920072244160774	E146,E94	,	$
+cream	F. verticillioides	Cyanoamino acid metabolism	1	3	0.3491290905194845	E108		
+cream	F. verticillioides	D-Amino acid metabolism	1	3	0.3491290905194845	E22		
+cream	F. verticillioides	Terpenoid backbone biosynthesis	1	3	0.3491290905194845	E7		
+cream	F. verticillioides	Biosynthesis of various plant secondary metabolites	1	3	0.3491290905194845	E41		
+cream	F. verticillioides	Galactose metabolism	2	7	0.3575473719655921	E51,E31	,	$
+cream	F. verticillioides	Sphingolipid metabolism	6	23	0.4094448015836573	E282,E277,E261,E251,E267,E265	,,,,,	$$$$$
+cream	F. verticillioides	Nitrogen metabolism	1	4	0.4255976979826736	E146		
+cream	F. verticillioides	Glycine, serine and threonine metabolism	1	4	0.4255976979826736	E19		
+cream	F. verticillioides	Biotin metabolism	1	4	0.4255976979826736	E41		
+cream	F. verticillioides	Butanoate metabolism	1	5	0.4751073968632973	E19		
+cream	F. verticillioides	beta-Alanine metabolism	1	5	0.4751073968632973	E19		
+cream	F. verticillioides	Folate biosynthesis	1	5	0.4751073968632973	E41		
+cream	F. verticillioides	Lipoic acid metabolism	2	10	0.4862603442822012	E41,E90	,	$
+cream	F. verticillioides	Glycerophospholipid metabolism	1	6	0.5016887582779768	E117		
+cream	F. verticillioides	Alanine, aspartate and glutamate metabolism	1	6	0.5016887582779768	E19		
+cream	F. verticillioides	Aminoacyl-tRNA biosynthesis	2	11	0.505719329394598	E22,E41	,	$
+cream	F. verticillioides	Starch and sucrose metabolism	1	7	0.5179130825195661	E31		
+cream	F. verticillioides	Glutathione metabolism	1	7	0.5179130825195661	E117		
+cream	F. verticillioides	Purine metabolism	2	13	0.5265966673809451	E218,E84	,	$
+cream	F. verticillioides	Valine, leucine and isoleucine degradation	1	8	0.5284129753778023	E19		
+cream	F. verticillioides	Valine, leucine and isoleucine biosynthesis	1	9	0.5340863868736033	E143		
+cream	F. verticillioides	Nucleotide metabolism	1	10	0.5373822716094734	E84		
+cream	F. verticillioides	2-Oxocarboxylic acid metabolism	2	18	0.5409128478280834	E19,E143	,	$
+cream	F. verticillioides	Biosynthesis of amino acids	2	22	0.5427291558249405	E22,E41	,	$
+cream	F. verticillioides	Biosynthesis of cofactors	2	29	0.5431985387904205	E41,E94	,	$
+cream	F. verticillioides	Carbon metabolism	0	6	0.5432189467454414			
+cream	F. verticillioides	Biosynthesis of nucleotide sugars	0	2	0.5432189467454414			
+cream	F. verticillioides	Nitrogen cycle	0	0	0.5432189467454414			
+cream	F. verticillioides	Sulfur cycle	0	1	0.5432189467454414			
+cream	F. verticillioides	Glycolysis / Gluconeogenesis	0	2	0.5432189467454414			
+cream	F. verticillioides	Citrate cycle (TCA cycle)	0	3	0.5432189467454414			
+cream	F. verticillioides	Pentose phosphate pathway	0	2	0.5432189467454414			
+cream	F. verticillioides	Pentose and glucuronate interconversions	0	2	0.5432189467454414			
+cream	F. verticillioides	Ascorbate and aldarate metabolism	0	3	0.5432189467454414			
+cream	F. verticillioides	Pyruvate metabolism	0	6	0.5432189467454414			
+cream	F. verticillioides	Glyoxylate and dicarboxylate metabolism	0	5	0.5432189467454414			
+cream	F. verticillioides	Propanoate metabolism	0	4	0.5432189467454414			
+cream	F. verticillioides	C5-Branched dibasic acid metabolism	0	2	0.5432189467454414			
+cream	F. verticillioides	Inositol phosphate metabolism	0	1	0.5432189467454414			
+cream	F. verticillioides	Carbon fixation by Calvin cycle	0	2	0.5432189467454414			
+cream	F. verticillioides	Methane metabolism	0	4	0.5432189467454414			
+cream	F. verticillioides	Sulfur metabolism	0	2	0.5432189467454414			
+cream	F. verticillioides	Steroid biosynthesis	0	15	0.5432189467454414			
+cream	F. verticillioides	Glycerolipid metabolism	0	1	0.5432189467454414			
+cream	F. verticillioides	Arachidonic acid metabolism	0	1	0.5432189467454414			
+cream	F. verticillioides	Pyrimidine metabolism	0	2	0.5432189467454414			
+cream	F. verticillioides	Lysine biosynthesis	0	3	0.5432189467454414			
+cream	F. verticillioides	Lysine degradation	0	4	0.5432189467454414			
+cream	F. verticillioides	Arginine biosynthesis	0	3	0.5432189467454414			
+cream	F. verticillioides	Histidine metabolism	0	1	0.5432189467454414			
+cream	F. verticillioides	Tyrosine metabolism	0	12	0.5432189467454414			
+cream	F. verticillioides	Phenylalanine metabolism	0	4	0.5432189467454414			
+cream	F. verticillioides	Tryptophan metabolism	0	3	0.5432189467454414			
+cream	F. verticillioides	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.5432189467454414			
+cream	F. verticillioides	Phosphonate and phosphinate metabolism	0	2	0.5432189467454414			
+cream	F. verticillioides	Selenocompound metabolism	0	2	0.5432189467454414			
+cream	F. verticillioides	Amino sugar and nucleotide sugar metabolism	0	2	0.5432189467454414			
+cream	F. verticillioides	Biosynthesis of various nucleotide sugars	0	1	0.5432189467454414			
+cream	F. verticillioides	N-Glycan biosynthesis	0	2	0.5432189467454414			
+cream	F. verticillioides	Various types of N-glycan biosynthesis	0	0	0.5432189467454414			
+cream	F. verticillioides	Mannose type O-glycan biosynthesis	0	0	0.5432189467454414			
+cream	F. verticillioides	Other types of O-glycan biosynthesis	0	0	0.5432189467454414			
+cream	F. verticillioides	Glycosaminoglycan degradation	0	0	0.5432189467454414			
+cream	F. verticillioides	Glycosphingolipid biosynthesis	0	0	0.5432189467454414			
+cream	F. verticillioides	Glycosphingolipid biosynthesis	0	0	0.5432189467454414			
+cream	F. verticillioides	Thiamine metabolism	0	3	0.5432189467454414			
+cream	F. verticillioides	Vitamin B6 metabolism	0	2	0.5432189467454414			
+cream	F. verticillioides	Nicotinate and nicotinamide metabolism	0	5	0.5432189467454414			
+cream	F. verticillioides	Porphyrin metabolism	0	5	0.5432189467454414			
+cream	F. verticillioides	Ubiquinone and other terpenoid-quinone biosynthesis	0	9	0.5432189467454414			
+cream	F. verticillioides	Sesquiterpenoid and triterpenoid biosynthesis	0	0	0.5432189467454414			
+cream	F. verticillioides	Diterpenoid biosynthesis	0	1	0.5432189467454414			
+cream	F. verticillioides	Carotenoid biosynthesis	0	2	0.5432189467454414			
+cream	F. verticillioides	Caffeine metabolism	0	0	0.5432189467454414			
+cream	F. verticillioides	Penicillin and cephalosporin biosynthesis	0	0	0.5432189467454414			
+cream	F. verticillioides	Carbapenem biosynthesis	0	1	0.5432189467454414			
+cream	F. verticillioides	Monobactam biosynthesis	0	0	0.5432189467454414			
+cream	F. verticillioides	Staurosporine biosynthesis	0	0	0.5432189467454414			
+cream	F. verticillioides	Atrazine degradation	0	0	0.5432189467454414			
+cream	cowpea (plant control)	Cutin, suberine and wax biosynthesis	20	28	9.345707049466828e-06	E552,E554,E553,E507,E371,E508,E359,E511,E509,E357,E358,E514,E512,E513,E473,E472,E447,E444,E426,E446	C19624,C19624,C19624,C19622,C00712,C19622,C19617,C00249,C19620,C19617,C19617,C00249,C00249,C00249,C18218,C18218,C19418/C19616,C19418/C19616,C18217,C19418/C19616	22-Oxodocosanoate$22-Oxodocosanoate$22-Oxodocosanoate$9,10-Dihydroxystearate$(9Z)-Octadecenoic acid$9,10-Dihydroxystearate$18-Oxooleate$Hexadecanoic acid$9,10-Epoxy-18-hydroxystearate$18-Oxooleate$18-Oxooleate$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$16-Hydroxypalmitate$16-Hydroxypalmitate$9,10-Epoxystearate/18-Hydroxyoleate$9,10-Epoxystearate/18-Hydroxyoleate$16-Feruloyloxypalmitate$9,10-Epoxystearate/18-Hydroxyoleate
+cream	cowpea (plant control)	Isoflavonoid biosynthesis	33	42	9.345707049466828e-06	E289,E365,E113,E290,E251,E226,E248,E407,E228,E249,E227,E250,E229,E222,E35,E225,E414,E230,E223,E231,E416,E224,E232,E242,E363,E234,E323,E241,E334,E115,E291,E366,E364	C00509/C06561/C08578/C09614/C09751/C09826/C15567/C16232,C00858/C12125,C09126,C00509/C06561/C08578/C09614/C09751/C09826/C15567/C16232,C01477/C02495/C06563/C10044,C10216,C01477/C02495/C06563/C10044,C04293/C10520/C12135/C16227/C16228,C10216,C01477/C02495/C06563/C10044,C10216,C01477/C02495/C06563/C10044,C05844/C10208/C12123,C08650/C09762/C09827/C16404,C16223,C08650/C09762/C09827/C16404,C10503,C05844/C10208/C12123,C08650/C09762/C09827/C16404,C05844/C10208/C12123,C10503,C08650/C09762/C09827/C16404,C05844/C10208/C12123,C00974/C01378/C05631/C12631/C15525/C16233,C00858/C12125,C10208/C12123,C01514/C05903/C12134,C00974/C01378/C05631/C12631/C15525/C16233,C00814/C01562/C02920/C10502/C10521/C14536,C09126,C00509/C06561/C08578/C09614/C09751/C09826/C15567/C16232,C00858/C12125,C00858/C12125	Naringenin/Naringenin chalcone/Butein/Butin/Garbanzol/Pinobanksin/2,7,4'-Trihydroxyisoflavanone/6,7,4'-Trihydroxyflavanone$Formononetin/Isoformononetin$Genistin$Naringenin/Naringenin chalcone/Butein/Butin/Garbanzol/Pinobanksin/2,7,4'-Trihydroxyisoflavanone/6,7,4'-Trihydroxyflavanone$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Daidzin$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Chrysoeriol/Pratensein/2'-Hydroxybiochanin A/(+)-Sophorol/(-)-Sophorol$Daidzin$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Daidzin$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$(-)-Medicocarpin$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Medicarpin$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Medicarpin$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$Formononetin/Isoformononetin$Daidzein/7,4'-Dihydroxyflavone$Luteolin/Kaempferol/2'-Hydroxygenistein$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$Biochanin A/Calycosin/2'-Hydroxyformononetin/(-)-Maackiain/Prunetin/Glycitein$Genistin$Naringenin/Naringenin chalcone/Butein/Butin/Garbanzol/Pinobanksin/2,7,4'-Trihydroxyisoflavanone/6,7,4'-Trihydroxyflavanone$Formononetin/Isoformononetin$Formononetin/Isoformononetin
+cream	cowpea (plant control)	Flavonoid biosynthesis	25	43	1.8691414098933652e-05	E289,E290,E251,E142,E248,E172,E249,E250,E229,E222,E173,E225,E230,E223,E231,E224,E232,E242,E166,E454,E234,E323,E241,E332,E291	C00509/C06561/C08578/C09614/C09751/C09826/C15567/C16232,C00509/C06561/C08578/C09614/C09751/C09826/C15567/C16232,C01477/C02495/C06563/C10044,C03648/C05907/C06562/C09727/C09736,C01477/C02495/C06563/C10044,C01604,C01477/C02495/C06563/C10044,C01477/C02495/C06563/C10044,C05844/C10208/C12123,C08650/C09762/C09827/C16404,C01604,C08650/C09762/C09827/C16404,C05844/C10208/C12123,C08650/C09762/C09827/C16404,C05844/C10208/C12123,C08650/C09762/C09827/C16404,C05844/C10208/C12123,C00974/C01378/C05631/C12631/C15525/C16233,C00852/C01527,C00774/C09320/C12124/C12128/C16415,C10208/C12123,C01514/C05903/C12134,C00974/C01378/C05631/C12631/C15525/C16233,C16405,C00509/C06561/C08578/C09614/C09751/C09826/C15567/C16232	Naringenin/Naringenin chalcone/Butein/Butin/Garbanzol/Pinobanksin/2,7,4'-Trihydroxyisoflavanone/6,7,4'-Trihydroxyflavanone$Naringenin/Naringenin chalcone/Butein/Butin/Garbanzol/Pinobanksin/2,7,4'-Trihydroxyisoflavanone/6,7,4'-Trihydroxyflavanone$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$cis-3,4-Leucopelargonidin/Luteoforol/(+)-Catechin/(-)-Epicatechin/Fisetinidol-4beta-ol$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Phlorizin$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Phlorizin$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$Chlorogenate/Scopolin$Phloretin/Afzelechin/Apiforol/(-)-Epiafzelechin/5-Deoxyleucopelargonidin$Daidzein/7,4'-Dihydroxyflavone$Luteolin/Kaempferol/2'-Hydroxygenistein$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$Homoeriodictyol chalcone$Naringenin/Naringenin chalcone/Butein/Butin/Garbanzol/Pinobanksin/2,7,4'-Trihydroxyisoflavanone/6,7,4'-Trihydroxyflavanone
+cream	cowpea (plant control)	Biosynthesis of unsaturated fatty acids	11	17	0.00070092802871	E452,E515,E518,E516,E371,E449,E514,E517,E512,E511,E513	C01595,C06426/C06427,C06426/C06427,C06426/C06427,C00712,C01595,C00249,C06426/C06427,C00249,C00249,C00249	Linoleate$(6Z,9Z,12Z)-Octadecatrienoic acid/(9Z,12Z,15Z)-Octadecatrienoic acid$(6Z,9Z,12Z)-Octadecatrienoic acid/(9Z,12Z,15Z)-Octadecatrienoic acid$(6Z,9Z,12Z)-Octadecatrienoic acid/(9Z,12Z,15Z)-Octadecatrienoic acid$(9Z)-Octadecenoic acid$Linoleate$Hexadecanoic acid$(6Z,9Z,12Z)-Octadecatrienoic acid/(9Z,12Z,15Z)-Octadecatrienoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	cowpea (plant control)	Fatty acid elongation	4	4	0.001962598480388	E513,E512,E511,E514	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	cowpea (plant control)	Taurine and hypotaurine metabolism	5	6	0.0027476378725432	E231,E232,E229,E233,E230	C05844/C10208/C12123,C05844/C10208/C12123,C05844/C10208/C12123,C05844,C05844/C10208/C12123	5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone
+cream	cowpea (plant control)	Fatty acid metabolism	4	5	0.0090466444238838	E513,E512,E511,E514	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	cowpea (plant control)	Fatty acid degradation	4	5	0.0090466444238838	E513,E512,E511,E514	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	cowpea (plant control)	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	4	5	0.0090466444238838	E513,E512,E511,E514	C00249,C00249,C00249,C00249	Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	cowpea (plant control)	Fatty acid biosynthesis	6	13	0.0650741581854375	E505,E371,E514,E512,E511,E513	,C00712,C00249,C00249,C00249,C00249	$(9Z)-Octadecenoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid$Hexadecanoic acid
+cream	cowpea (plant control)	Flavone and flavonol biosynthesis	9	25	0.1540172521752133	E249,E250,E199,E251,E323,E198,E219,E248,E407	C01477/C02495/C06563/C10044,C01477/C02495/C06563/C10044,,C01477/C02495/C06563/C10044,C01514/C05903/C12134,,,C01477/C02495/C06563/C10044,C04293/C10520/C12135/C16227/C16228	Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Luteolin/Kaempferol/2'-Hydroxygenistein$$$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Chrysoeriol/Pratensein/2'-Hydroxybiochanin A/(+)-Sophorol/(-)-Sophorol
+cream	cowpea (plant control)	Tryptophan metabolism	2	4	0.1646993953327539	E48,E177	,	$
+cream	cowpea (plant control)	Glucosinolate metabolism	4	10	0.1674096503770993	E177,E269,E267,E268	,,,	$$$
+cream	cowpea (plant control)	Biosynthesis of various plant secondary metabolites	5	14	0.2176054429397856	E175,E481,E48,E166,E20	,,,C00852/C01527,	$$$Chlorogenate/Scopolin$
+cream	cowpea (plant control)	Linoleic acid metabolism	3	8	0.2398295343034177	E347,E452,E449	,C01595,C01595	$Linoleate$Linoleate
+cream	cowpea (plant control)	Ether lipid metabolism	1	2	0.2721002607452267	E551		
+cream	cowpea (plant control)	Pyrimidine metabolism	1	2	0.2721002607452267	E23		
+cream	cowpea (plant control)	Stilbenoid, diarylheptanoid and gingerol biosynthesis	1	2	0.2721002607452267	E166	C00852/C01527	Chlorogenate/Scopolin
+cream	cowpea (plant control)	alpha-Linolenic acid metabolism	7	22	0.2756422837169746	E515,E518,E377,E516,E517,E347,E375	C06426/C06427,C06426/C06427,,C06426/C06427,C06426/C06427,,	(6Z,9Z,12Z)-Octadecatrienoic acid/(9Z,12Z,15Z)-Octadecatrienoic acid$(6Z,9Z,12Z)-Octadecatrienoic acid/(9Z,12Z,15Z)-Octadecatrienoic acid$$(6Z,9Z,12Z)-Octadecatrienoic acid/(9Z,12Z,15Z)-Octadecatrienoic acid$(6Z,9Z,12Z)-Octadecatrienoic acid/(9Z,12Z,15Z)-Octadecatrienoic acid$$
+cream	cowpea (plant control)	Sphingolipid metabolism	6	19	0.2893057074232951	E496,E502,E500,E470,E528,E519	,,,,,	$$$$$
+cream	cowpea (plant control)	Arginine and proline metabolism	3	9	0.293286978626368	E175,E23,E26	,,	$$
+cream	cowpea (plant control)	Pantothenate and CoA biosynthesis	3	9	0.293286978626368	E411,E412,E413	,,	$$
+cream	cowpea (plant control)	Fructose and mannose metabolism	2	6	0.3244922944645377	E287,E64	,	$
+cream	cowpea (plant control)	Cysteine and methionine metabolism	3	10	0.3512583994542107	E175,E48,E23	,,	$$
+cream	cowpea (plant control)	Cyanoamino acid metabolism	1	3	0.3738095905645742	E153		
+cream	cowpea (plant control)	Lipoic acid metabolism	1	3	0.3738095905645742	E48		
+cream	cowpea (plant control)	One carbon pool by folate	1	3	0.3738095905645742	E48		
+cream	cowpea (plant control)	Galactose metabolism	2	7	0.3859216269006831	E64,E37	,	$
+cream	cowpea (plant control)	2-Oxocarboxylic acid metabolism	6	22	0.4037906187792637	E23,E215,E269,E177,E267,E268	,,,,,	$$$$$
+cream	cowpea (plant control)	beta-Alanine metabolism	1	4	0.4519490472051663	E23		
+cream	cowpea (plant control)	Amino sugar and nucleotide sugar metabolism	1	4	0.4519490472051663	E287		
+cream	cowpea (plant control)	Biotin metabolism	1	4	0.4519490472051663	E48		
+cream	cowpea (plant control)	Terpenoid backbone biosynthesis	1	4	0.4519490472051663	E8		
+cream	cowpea (plant control)	Biosynthesis of nucleotide sugars	1	5	0.5003411183073055	E287		
+cream	cowpea (plant control)	Butanoate metabolism	1	5	0.5003411183073055	E23		
+cream	cowpea (plant control)	Riboflavin metabolism	1	5	0.5003411183073055	E127		
+cream	cowpea (plant control)	Folate biosynthesis	1	5	0.5003411183073055	E48		
+cream	cowpea (plant control)	Alanine, aspartate and glutamate metabolism	1	6	0.5301539237951047	E23		
+cream	cowpea (plant control)	Thiamine metabolism	1	6	0.5301539237951047	E48		
+cream	cowpea (plant control)	Aminoacyl-tRNA biosynthesis	2	11	0.5351164942383716	E48,E26	,	$
+cream	cowpea (plant control)	Starch and sucrose metabolism	1	7	0.5503313053149036	E37		
+cream	cowpea (plant control)	Glutathione metabolism	1	7	0.5503313053149036	E175		
+cream	cowpea (plant control)	Purine metabolism	2	13	0.5604059775142288	E410,E116	,	$
+cream	cowpea (plant control)	Valine, leucine and isoleucine degradation	1	8	0.562050821954935	E23		
+cream	cowpea (plant control)	Porphyrin metabolism	1	8	0.562050821954935	E93		
+cream	cowpea (plant control)	Valine, leucine and isoleucine biosynthesis	1	9	0.5691348678984308	E215		
+cream	cowpea (plant control)	Nucleotide metabolism	1	10	0.57388248707956	E116		
+cream	cowpea (plant control)	Phenylpropanoid biosynthesis	2	17	0.5773030158596648	E166,E57	C00852/C01527,	Chlorogenate/Scopolin$
+cream	cowpea (plant control)	Biosynthesis of amino acids	2	20	0.5810506443865011	E48,E26	,	$
+cream	cowpea (plant control)	Steroid biosynthesis	1	18	0.5825459575144157	E481		
+cream	cowpea (plant control)	Diterpenoid biosynthesis	1	20	0.5827048345342567	E530		
+cream	cowpea (plant control)	Brassinosteroid biosynthesis	2	34	0.5828356744329493	E424,E479	,	$
+cream	cowpea (plant control)	Carbon metabolism	0	6	0.5828450201399987			
+cream	cowpea (plant control)	Biosynthesis of cofactors	2	44	0.5828450201399987	E48,E127	,	$
+cream	cowpea (plant control)	Nitrogen cycle	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Sulfur cycle	0	2	0.5828450201399987			
+cream	cowpea (plant control)	Glycolysis / Gluconeogenesis	0	2	0.5828450201399987			
+cream	cowpea (plant control)	Citrate cycle (TCA cycle)	0	3	0.5828450201399987			
+cream	cowpea (plant control)	Pentose phosphate pathway	0	2	0.5828450201399987			
+cream	cowpea (plant control)	Pentose and glucuronate interconversions	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Ascorbate and aldarate metabolism	0	2	0.5828450201399987			
+cream	cowpea (plant control)	Pyruvate metabolism	0	4	0.5828450201399987			
+cream	cowpea (plant control)	Glyoxylate and dicarboxylate metabolism	0	5	0.5828450201399987			
+cream	cowpea (plant control)	Propanoate metabolism	0	3	0.5828450201399987			
+cream	cowpea (plant control)	C5-Branched dibasic acid metabolism	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Inositol phosphate metabolism	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Sulfoquinovose metabolism	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Carbon fixation by Calvin cycle	0	3	0.5828450201399987			
+cream	cowpea (plant control)	Nitrogen metabolism	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Sulfur metabolism	0	2	0.5828450201399987			
+cream	cowpea (plant control)	Glycerolipid metabolism	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Glycerophospholipid metabolism	0	5	0.5828450201399987			
+cream	cowpea (plant control)	Arachidonic acid metabolism	0	3	0.5828450201399987			
+cream	cowpea (plant control)	Glycine, serine and threonine metabolism	0	3	0.5828450201399987			
+cream	cowpea (plant control)	Lysine biosynthesis	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Lysine degradation	0	3	0.5828450201399987			
+cream	cowpea (plant control)	Arginine biosynthesis	0	3	0.5828450201399987			
+cream	cowpea (plant control)	Histidine metabolism	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Tyrosine metabolism	0	5	0.5828450201399987			
+cream	cowpea (plant control)	Phenylalanine metabolism	0	4	0.5828450201399987			
+cream	cowpea (plant control)	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.5828450201399987			
+cream	cowpea (plant control)	Phosphonate and phosphinate metabolism	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Selenocompound metabolism	0	1	0.5828450201399987			
+cream	cowpea (plant control)	D-Amino acid metabolism	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Biosynthesis of various nucleotide sugars	0	2	0.5828450201399987			
+cream	cowpea (plant control)	N-Glycan biosynthesis	0	2	0.5828450201399987			
+cream	cowpea (plant control)	Various types of N-glycan biosynthesis	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Other types of O-glycan biosynthesis	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Glycosaminoglycan degradation	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Glycosphingolipid biosynthesis	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Glycosphingolipid biosynthesis	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Glycosphingolipid biosynthesis	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Lipopolysaccharide biosynthesis	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Vitamin B6 metabolism	0	2	0.5828450201399987			
+cream	cowpea (plant control)	Nicotinate and nicotinamide metabolism	0	5	0.5828450201399987			
+cream	cowpea (plant control)	Ubiquinone and other terpenoid-quinone biosynthesis	0	26	0.5828450201399987			
+cream	cowpea (plant control)	Monoterpenoid biosynthesis	0	2	0.5828450201399987			
+cream	cowpea (plant control)	Sesquiterpenoid and triterpenoid biosynthesis	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Carotenoid biosynthesis	0	14	0.5828450201399987			
+cream	cowpea (plant control)	Zeatin biosynthesis	0	7	0.5828450201399987			
+cream	cowpea (plant control)	Anthocyanin biosynthesis	0	1	0.5828450201399987			
+cream	cowpea (plant control)	Indole alkaloid biosynthesis	0	2	0.5828450201399987			
+cream	cowpea (plant control)	Isoquinoline alkaloid biosynthesis	0	3	0.5828450201399987			
+cream	cowpea (plant control)	Tropane, piperidine and pyridine alkaloid biosynthesis	0	7	0.5828450201399987			
+cream	cowpea (plant control)	Caffeine metabolism	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Betalain biosynthesis	0	0	0.5828450201399987			
+cream	cowpea (plant control)	Monobactam biosynthesis	0	0	0.5828450201399987			
+brown	A. flavus	Taurine and hypotaurine metabolism	4	6	0.0031413824102786	E167,E166,E163,E165	C05844,C05844,C05844,C05844	5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine
+brown	A. flavus	Aflatoxin biosynthesis	5	9	0.0038080423430066	E152,E243,E236,E272,E33	C20453,C06800/C20444,C16753,C03686,C20500/C20501	Norsolorinic acid anthrone$Aflatoxin B1/Dihydrodemethylsterigmatocystin$Aflatoxin B2$O-Methylsterigmatocystin$(1'S,5'S)-5'-Hydroxyaverantin/(1'S,5'R)-5'-Hydroxyaverantin
+brown	A. flavus	Galactose metabolism	3	7	0.0433631983515318	E54,E31,E55	C00392/C00794,C00089/C00185/C00208/C00243/C00252/C01083/C01235/C05400/C05402,C00392/C00794	Mannitol/D-Sorbitol$Sucrose/Cellobiose/Maltose/Lactose/Isomaltose/alpha,alpha-Trehalose/alpha-D-Galactosyl-(1->3)-1D-myo-inositol/Epimelibiose/Melibiose$Mannitol/D-Sorbitol
+brown	A. flavus	Fructose and mannose metabolism	2	6	0.1450894435409743	E54,E55	C00392/C00794,C00392/C00794	Mannitol/D-Sorbitol$Mannitol/D-Sorbitol
+brown	A. flavus	Indole diterpene alkaloid biosynthesis	1	2	0.1530287572852799	E310		
+brown	A. flavus	Linoleic acid metabolism	2	8	0.2274522479570913	E256,E219	,	$
+brown	A. flavus	Valine, leucine and isoleucine degradation	2	8	0.2274522479570913	E19,E122	,	$
+brown	A. flavus	Valine, leucine and isoleucine biosynthesis	2	9	0.2751487358713548	E122,E123	,	$
+brown	A. flavus	Pantothenate and CoA biosynthesis	2	9	0.2751487358713548	E245,E247	,	$
+brown	A. flavus	Fatty acid elongation	1	4	0.2889263744810658	E286		
+brown	A. flavus	Biosynthesis of unsaturated fatty acids	1	4	0.2889263744810658	E286		
+brown	A. flavus	Glycine, serine and threonine metabolism	1	4	0.2889263744810658	E19		
+brown	A. flavus	One carbon pool by folate	1	4	0.2889263744810658	E19		
+brown	A. flavus	Terpenoid backbone biosynthesis	1	4	0.2889263744810658	E7		
+brown	A. flavus	Lipoic acid metabolism	2	10	0.3103706023171483	E122,E93	,	$
+brown	A. flavus	Fatty acid metabolism	1	5	0.3351178270926556	E286		
+brown	A. flavus	Butanoate metabolism	1	5	0.3351178270926556	E19		
+brown	A. flavus	Fatty acid biosynthesis	1	5	0.3351178270926556	E286		
+brown	A. flavus	Fatty acid degradation	1	5	0.3351178270926556	E286		
+brown	A. flavus	beta-Alanine metabolism	1	5	0.3351178270926556	E19		
+brown	A. flavus	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	1	5	0.3351178270926556	E286		
+brown	A. flavus	Folate biosynthesis	1	5	0.3351178270926556	E178		
+brown	A. flavus	Biosynthesis of various other secondary metabolites	1	5	0.3351178270926556	E153		
+brown	A. flavus	Sphingolipid metabolism	4	23	0.3552287350632822	E298,E280,E297,E265	,,,	$$$
+brown	A. flavus	2-Oxocarboxylic acid metabolism	3	18	0.3662185230452218	E19,E122,E123	,,	$$
+brown	A. flavus	Pyruvate metabolism	1	6	0.367016494782881	E123		
+brown	A. flavus	Alanine, aspartate and glutamate metabolism	1	6	0.367016494782881	E19		
+brown	A. flavus	alpha-Linolenic acid metabolism	2	13	0.380238583448652	E230,E290	,	$
+brown	A. flavus	Purine metabolism	2	13	0.380238583448652	E87,E242	,	$
+brown	A. flavus	Starch and sucrose metabolism	1	7	0.3891273825516914	E31	C00089/C00185/C00208/C00243/C00252/C01083/C01235/C05400/C05402	Sucrose/Cellobiose/Maltose/Lactose/Isomaltose/alpha,alpha-Trehalose/alpha-D-Galactosyl-(1->3)-1D-myo-inositol/Epimelibiose/Melibiose
+brown	A. flavus	Cysteine and methionine metabolism	1	8	0.4029858284259754	E19		
+brown	A. flavus	Arginine and proline metabolism	1	9	0.4129049201523217	E19		
+brown	A. flavus	Nucleotide metabolism	1	10	0.4196523267441743	E87		
+brown	A. flavus	Biosynthesis of amino acids	2	22	0.4285714285714285	E122,E123	,	$
+brown	A. flavus	Biosynthesis of cofactors	1	26	0.4325814890758679	E178		
+brown	A. flavus	Carbon metabolism	0	6	0.4326016908920111			
+brown	A. flavus	Biosynthesis of nucleotide sugars	0	2	0.4326016908920111			
+brown	A. flavus	Nitrogen cycle	0	0	0.4326016908920111			
+brown	A. flavus	Sulfur cycle	0	1	0.4326016908920111			
+brown	A. flavus	Glycolysis / Gluconeogenesis	0	2	0.4326016908920111			
+brown	A. flavus	Citrate cycle (TCA cycle)	0	3	0.4326016908920111			
+brown	A. flavus	Pentose phosphate pathway	0	2	0.4326016908920111			
+brown	A. flavus	Pentose and glucuronate interconversions	0	2	0.4326016908920111			
+brown	A. flavus	Ascorbate and aldarate metabolism	0	2	0.4326016908920111			
+brown	A. flavus	Glyoxylate and dicarboxylate metabolism	0	5	0.4326016908920111			
+brown	A. flavus	Propanoate metabolism	0	4	0.4326016908920111			
+brown	A. flavus	C5-Branched dibasic acid metabolism	0	3	0.4326016908920111			
+brown	A. flavus	Inositol phosphate metabolism	0	1	0.4326016908920111			
+brown	A. flavus	Carbon fixation by Calvin cycle	0	2	0.4326016908920111			
+brown	A. flavus	Methane metabolism	0	4	0.4326016908920111			
+brown	A. flavus	Nitrogen metabolism	0	4	0.4326016908920111			
+brown	A. flavus	Sulfur metabolism	0	2	0.4326016908920111			
+brown	A. flavus	Steroid biosynthesis	0	9	0.4326016908920111			
+brown	A. flavus	Glycerolipid metabolism	0	1	0.4326016908920111			
+brown	A. flavus	Glycerophospholipid metabolism	0	6	0.4326016908920111			
+brown	A. flavus	Ether lipid metabolism	0	2	0.4326016908920111			
+brown	A. flavus	Arachidonic acid metabolism	0	0	0.4326016908920111			
+brown	A. flavus	Pyrimidine metabolism	0	1	0.4326016908920111			
+brown	A. flavus	Lysine biosynthesis	0	3	0.4326016908920111			
+brown	A. flavus	Lysine degradation	0	4	0.4326016908920111			
+brown	A. flavus	Arginine biosynthesis	0	3	0.4326016908920111			
+brown	A. flavus	Histidine metabolism	0	1	0.4326016908920111			
+brown	A. flavus	Tyrosine metabolism	0	12	0.4326016908920111			
+brown	A. flavus	Phenylalanine metabolism	0	4	0.4326016908920111			
+brown	A. flavus	Tryptophan metabolism	0	3	0.4326016908920111			
+brown	A. flavus	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.4326016908920111			
+brown	A. flavus	Phosphonate and phosphinate metabolism	0	2	0.4326016908920111			
+brown	A. flavus	Selenocompound metabolism	0	2	0.4326016908920111			
+brown	A. flavus	Cyanoamino acid metabolism	0	3	0.4326016908920111			
+brown	A. flavus	D-Amino acid metabolism	0	3	0.4326016908920111			
+brown	A. flavus	Glutathione metabolism	0	7	0.4326016908920111			
+brown	A. flavus	Amino sugar and nucleotide sugar metabolism	0	2	0.4326016908920111			
+brown	A. flavus	Biosynthesis of various nucleotide sugars	0	1	0.4326016908920111			
+brown	A. flavus	N-Glycan biosynthesis	0	2	0.4326016908920111			
+brown	A. flavus	Various types of N-glycan biosynthesis	0	0	0.4326016908920111			
+brown	A. flavus	Mannose type O-glycan biosynthesis	0	0	0.4326016908920111			
+brown	A. flavus	Other types of O-glycan biosynthesis	0	0	0.4326016908920111			
+brown	A. flavus	Glycosaminoglycan degradation	0	0	0.4326016908920111			
+brown	A. flavus	Glycosphingolipid biosynthesis	0	0	0.4326016908920111			
+brown	A. flavus	Thiamine metabolism	0	3	0.4326016908920111			
+brown	A. flavus	Riboflavin metabolism	0	6	0.4326016908920111			
+brown	A. flavus	Vitamin B6 metabolism	0	2	0.4326016908920111			
+brown	A. flavus	Nicotinate and nicotinamide metabolism	0	5	0.4326016908920111			
+brown	A. flavus	Biotin metabolism	0	4	0.4326016908920111			
+brown	A. flavus	Porphyrin metabolism	0	5	0.4326016908920111			
+brown	A. flavus	Ubiquinone and other terpenoid-quinone biosynthesis	0	7	0.4326016908920111			
+brown	A. flavus	Sesquiterpenoid and triterpenoid biosynthesis	0	0	0.4326016908920111			
+brown	A. flavus	Carotenoid biosynthesis	0	2	0.4326016908920111			
+brown	A. flavus	Biosynthesis of siderophore group nonribosomal peptides	0	2	0.4326016908920111			
+brown	A. flavus	Indole alkaloid biosynthesis	0	2	0.4326016908920111			
+brown	A. flavus	Caffeine metabolism	0	0	0.4326016908920111			
+brown	A. flavus	Penicillin and cephalosporin biosynthesis	0	3	0.4326016908920111			
+brown	A. flavus	Carbapenem biosynthesis	0	1	0.4326016908920111			
+brown	A. flavus	Monobactam biosynthesis	0	0	0.4326016908920111			
+brown	A. flavus	Staurosporine biosynthesis	0	0	0.4326016908920111			
+brown	A. flavus	Biosynthesis of various siderophores	0	2	0.4326016908920111			
+brown	A. flavus	Biosynthesis of various plant secondary metabolites	0	3	0.4326016908920111			
+brown	A. flavus	Atrazine degradation	0	0	0.4326016908920111			
+brown	A. flavus	Aminoacyl-tRNA biosynthesis	0	11	0.4326016908920111			
+brown	F. oxysporum	Taurine and hypotaurine metabolism	4	6	0.0010624889324069	E157,E156,E154,E158	C05844,C05844,C05844,C05844	5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine
+brown	F. oxysporum	Galactose metabolism	3	7	0.0229789273028405	E51,E31,E52	C00392/C00794,C00089/C00185/C00208/C00243/C00252/C01083/C01235/C01725/C05400/C05402,C00392/C00794	Mannitol/D-Sorbitol$Sucrose/Cellobiose/Maltose/Lactose/Isomaltose/alpha,alpha-Trehalose/alpha-D-Galactosyl-(1->3)-1D-myo-inositol/Levanbiose/Epimelibiose/Melibiose$Mannitol/D-Sorbitol
+brown	F. oxysporum	Fructose and mannose metabolism	2	6	0.0856241080822074	E51,E52	C00392/C00794,C00392/C00794	Mannitol/D-Sorbitol$Mannitol/D-Sorbitol
+brown	F. oxysporum	Linoleic acid metabolism	2	8	0.1596858366058687	E197,E241	,	$
+brown	F. oxysporum	Valine, leucine and isoleucine degradation	2	8	0.1596858366058687	E19,E119	,	$
+brown	F. oxysporum	Glycine, serine and threonine metabolism	1	3	0.1754356725450776	E19		
+brown	F. oxysporum	One carbon pool by folate	1	3	0.1754356725450776	E19		
+brown	F. oxysporum	Terpenoid backbone biosynthesis	1	3	0.1754356725450776	E7		
+brown	F. oxysporum	Valine, leucine and isoleucine biosynthesis	2	9	0.1948833866313892	E120,E119	,	$
+brown	F. oxysporum	Pantothenate and CoA biosynthesis	2	9	0.1948833866313892	E221,E219	,	$
+brown	F. oxysporum	Lipoic acid metabolism	2	10	0.2288309496776075	E90,E119	,	$
+brown	F. oxysporum	Fatty acid elongation	1	4	0.232747575546088	E270		
+brown	F. oxysporum	alpha-Linolenic acid metabolism	1	4	0.232747575546088	E274		
+brown	F. oxysporum	Biosynthesis of unsaturated fatty acids	1	4	0.232747575546088	E270		
+brown	F. oxysporum	Sphingolipid metabolism	4	23	0.2468307621795606	E250,E281,E282,E263	,,,	$$$
+brown	F. oxysporum	2-Oxocarboxylic acid metabolism	3	18	0.2792262580598119	E19,E120,E119	,,	$$
+brown	F. oxysporum	Fatty acid metabolism	1	5	0.2803616628993448	E270		
+brown	F. oxysporum	Butanoate metabolism	1	5	0.2803616628993448	E19		
+brown	F. oxysporum	Fatty acid biosynthesis	1	5	0.2803616628993448	E270		
+brown	F. oxysporum	Fatty acid degradation	1	5	0.2803616628993448	E270		
+brown	F. oxysporum	beta-Alanine metabolism	1	5	0.2803616628993448	E19		
+brown	F. oxysporum	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	1	5	0.2803616628993448	E270		
+brown	F. oxysporum	Folate biosynthesis	1	5	0.2803616628993448	E169		
+brown	F. oxysporum	Purine metabolism	2	13	0.3205904105165571	E217,E84	,	$
+brown	F. oxysporum	Pyruvate metabolism	1	6	0.3208612410287393	E120		
+brown	F. oxysporum	Alanine, aspartate and glutamate metabolism	1	6	0.3208612410287393	E19		
+brown	F. oxysporum	Starch and sucrose metabolism	1	7	0.349121363319132	E31	C00089/C00185/C00208/C00243/C00252/C01083/C01235/C01725/C05400/C05402	Sucrose/Cellobiose/Maltose/Lactose/Isomaltose/alpha,alpha-Trehalose/alpha-D-Galactosyl-(1->3)-1D-myo-inositol/Levanbiose/Epimelibiose/Melibiose
+brown	F. oxysporum	Cutin, suberine and wax biosynthesis	1	7	0.349121363319132	E236		
+brown	F. oxysporum	Cysteine and methionine metabolism	1	8	0.3719127925750773	E19		
+brown	F. oxysporum	Arginine and proline metabolism	1	9	0.3868918032103832	E19		
+brown	F. oxysporum	Nucleotide metabolism	1	10	0.3989229278861678	E84		
+brown	F. oxysporum	Biosynthesis of amino acids	2	22	0.4166310767596171	E120,E119	,	$
+brown	F. oxysporum	Biosynthesis of cofactors	1	29	0.4294330267393048	E169		
+brown	F. oxysporum	Carbon metabolism	0	6	0.429630941344361			
+brown	F. oxysporum	Biosynthesis of nucleotide sugars	0	2	0.429630941344361			
+brown	F. oxysporum	Nitrogen cycle	0	0	0.429630941344361			
+brown	F. oxysporum	Sulfur cycle	0	1	0.429630941344361			
+brown	F. oxysporum	Glycolysis / Gluconeogenesis	0	2	0.429630941344361			
+brown	F. oxysporum	Citrate cycle (TCA cycle)	0	3	0.429630941344361			
+brown	F. oxysporum	Pentose phosphate pathway	0	2	0.429630941344361			
+brown	F. oxysporum	Pentose and glucuronate interconversions	0	2	0.429630941344361			
+brown	F. oxysporum	Ascorbate and aldarate metabolism	0	3	0.429630941344361			
+brown	F. oxysporum	Glyoxylate and dicarboxylate metabolism	0	5	0.429630941344361			
+brown	F. oxysporum	Propanoate metabolism	0	4	0.429630941344361			
+brown	F. oxysporum	C5-Branched dibasic acid metabolism	0	2	0.429630941344361			
+brown	F. oxysporum	Inositol phosphate metabolism	0	1	0.429630941344361			
+brown	F. oxysporum	Carbon fixation by Calvin cycle	0	2	0.429630941344361			
+brown	F. oxysporum	Methane metabolism	0	4	0.429630941344361			
+brown	F. oxysporum	Nitrogen metabolism	0	4	0.429630941344361			
+brown	F. oxysporum	Sulfur metabolism	0	2	0.429630941344361			
+brown	F. oxysporum	Steroid biosynthesis	0	15	0.429630941344361			
+brown	F. oxysporum	Glycerolipid metabolism	0	1	0.429630941344361			
+brown	F. oxysporum	Glycerophospholipid metabolism	0	6	0.429630941344361			
+brown	F. oxysporum	Ether lipid metabolism	0	2	0.429630941344361			
+brown	F. oxysporum	Arachidonic acid metabolism	0	1	0.429630941344361			
+brown	F. oxysporum	Pyrimidine metabolism	0	2	0.429630941344361			
+brown	F. oxysporum	Lysine biosynthesis	0	3	0.429630941344361			
+brown	F. oxysporum	Lysine degradation	0	4	0.429630941344361			
+brown	F. oxysporum	Arginine biosynthesis	0	3	0.429630941344361			
+brown	F. oxysporum	Histidine metabolism	0	1	0.429630941344361			
+brown	F. oxysporum	Tyrosine metabolism	0	12	0.429630941344361			
+brown	F. oxysporum	Phenylalanine metabolism	0	4	0.429630941344361			
+brown	F. oxysporum	Tryptophan metabolism	0	3	0.429630941344361			
+brown	F. oxysporum	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.429630941344361			
+brown	F. oxysporum	Phosphonate and phosphinate metabolism	0	2	0.429630941344361			
+brown	F. oxysporum	Selenocompound metabolism	0	2	0.429630941344361			
+brown	F. oxysporum	Cyanoamino acid metabolism	0	3	0.429630941344361			
+brown	F. oxysporum	D-Amino acid metabolism	0	3	0.429630941344361			
+brown	F. oxysporum	Glutathione metabolism	0	7	0.429630941344361			
+brown	F. oxysporum	Amino sugar and nucleotide sugar metabolism	0	2	0.429630941344361			
+brown	F. oxysporum	Biosynthesis of various nucleotide sugars	0	1	0.429630941344361			
+brown	F. oxysporum	N-Glycan biosynthesis	0	2	0.429630941344361			
+brown	F. oxysporum	Various types of N-glycan biosynthesis	0	0	0.429630941344361			
+brown	F. oxysporum	Mannose type O-glycan biosynthesis	0	0	0.429630941344361			
+brown	F. oxysporum	Other types of O-glycan biosynthesis	0	0	0.429630941344361			
+brown	F. oxysporum	Glycosaminoglycan degradation	0	0	0.429630941344361			
+brown	F. oxysporum	Glycosphingolipid biosynthesis	0	0	0.429630941344361			
+brown	F. oxysporum	Glycosphingolipid biosynthesis	0	0	0.429630941344361			
+brown	F. oxysporum	Thiamine metabolism	0	3	0.429630941344361			
+brown	F. oxysporum	Riboflavin metabolism	0	6	0.429630941344361			
+brown	F. oxysporum	Vitamin B6 metabolism	0	2	0.429630941344361			
+brown	F. oxysporum	Nicotinate and nicotinamide metabolism	0	5	0.429630941344361			
+brown	F. oxysporum	Biotin metabolism	0	4	0.429630941344361			
+brown	F. oxysporum	Porphyrin metabolism	0	5	0.429630941344361			
+brown	F. oxysporum	Ubiquinone and other terpenoid-quinone biosynthesis	0	9	0.429630941344361			
+brown	F. oxysporum	Sesquiterpenoid and triterpenoid biosynthesis	0	0	0.429630941344361			
+brown	F. oxysporum	Carotenoid biosynthesis	0	2	0.429630941344361			
+brown	F. oxysporum	Caffeine metabolism	0	0	0.429630941344361			
+brown	F. oxysporum	Penicillin and cephalosporin biosynthesis	0	0	0.429630941344361			
+brown	F. oxysporum	Carbapenem biosynthesis	0	1	0.429630941344361			
+brown	F. oxysporum	Monobactam biosynthesis	0	0	0.429630941344361			
+brown	F. oxysporum	Aflatoxin biosynthesis	0	2	0.429630941344361			
+brown	F. oxysporum	Biosynthesis of various siderophores	0	2	0.429630941344361			
+brown	F. oxysporum	Biosynthesis of various plant secondary metabolites	0	3	0.429630941344361			
+brown	F. oxysporum	Atrazine degradation	0	0	0.429630941344361			
+brown	F. oxysporum	Aminoacyl-tRNA biosynthesis	0	11	0.429630941344361			
+brown	F. verticillioides	Taurine and hypotaurine metabolism	4	6	0.0013061091213354	E156,E154,E158,E157	C05844,C05844,C05844,C05844	5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine$5-L-Glutamyl-taurine
+brown	F. verticillioides	Galactose metabolism	3	7	0.0219793675574739	E51,E31,E52	C00392/C00794,C00089/C00185/C00208/C00243/C00252/C01083/C01235/C01725/C05400/C05402,C00392/C00794	Mannitol/D-Sorbitol$Sucrose/Cellobiose/Maltose/Lactose/Isomaltose/alpha,alpha-Trehalose/alpha-D-Galactosyl-(1->3)-1D-myo-inositol/Levanbiose/Epimelibiose/Melibiose$Mannitol/D-Sorbitol
+brown	F. verticillioides	Fructose and mannose metabolism	2	6	0.0851930082346098	E51,E52	C00392/C00794,C00392/C00794	Mannitol/D-Sorbitol$Mannitol/D-Sorbitol
+brown	F. verticillioides	Linoleic acid metabolism	2	8	0.1559984081795083	E242,E198	,	$
+brown	F. verticillioides	Valine, leucine and isoleucine degradation	2	8	0.1559984081795083	E119,E19	,	$
+brown	F. verticillioides	Terpenoid backbone biosynthesis	1	3	0.172416607993796	E7		
+brown	F. verticillioides	Valine, leucine and isoleucine biosynthesis	2	9	0.1901409169294191	E119,E120	,	$
+brown	F. verticillioides	Pantothenate and CoA biosynthesis	2	9	0.1901409169294191	E220,E222	,	$
+brown	F. verticillioides	Lipoic acid metabolism	2	10	0.2243650574994132	E119,E90	,	$
+brown	F. verticillioides	Fatty acid elongation	1	4	0.2284568524810971	E271		
+brown	F. verticillioides	alpha-Linolenic acid metabolism	1	4	0.2284568524810971	E275		
+brown	F. verticillioides	Biosynthesis of unsaturated fatty acids	1	4	0.2284568524810971	E271		
+brown	F. verticillioides	Glycine, serine and threonine metabolism	1	4	0.2284568524810971	E19		
+brown	F. verticillioides	One carbon pool by folate	1	4	0.2284568524810971	E19		
+brown	F. verticillioides	Sphingolipid metabolism	4	23	0.2413138641442434	E251,E283,E264,E282	,,,	$$$
+brown	F. verticillioides	2-Oxocarboxylic acid metabolism	3	18	0.2728543586289936	E119,E19,E120	,,	$$
+brown	F. verticillioides	Fatty acid metabolism	1	5	0.2742625075254334	E271		
+brown	F. verticillioides	Butanoate metabolism	1	5	0.2742625075254334	E19		
+brown	F. verticillioides	Fatty acid biosynthesis	1	5	0.2742625075254334	E271		
+brown	F. verticillioides	Fatty acid degradation	1	5	0.2742625075254334	E271		
+brown	F. verticillioides	beta-Alanine metabolism	1	5	0.2742625075254334	E19		
+brown	F. verticillioides	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	1	5	0.2742625075254334	E271		
+brown	F. verticillioides	Folate biosynthesis	1	5	0.2742625075254334	E169		
+brown	F. verticillioides	Purine metabolism	2	13	0.3119151845389333	E218,E84	,	$
+brown	F. verticillioides	Pyruvate metabolism	1	6	0.3122519157967776	E120		
+brown	F. verticillioides	Alanine, aspartate and glutamate metabolism	1	6	0.3122519157967776	E19		
+brown	F. verticillioides	Starch and sucrose metabolism	1	7	0.3403434658830012	E31	C00089/C00185/C00208/C00243/C00252/C01083/C01235/C01725/C05400/C05402	Sucrose/Cellobiose/Maltose/Lactose/Isomaltose/alpha,alpha-Trehalose/alpha-D-Galactosyl-(1->3)-1D-myo-inositol/Levanbiose/Epimelibiose/Melibiose
+brown	F. verticillioides	Cutin, suberine and wax biosynthesis	1	7	0.3403434658830012	E237		
+brown	F. verticillioides	Cysteine and methionine metabolism	1	8	0.3622718135529229	E19		
+brown	F. verticillioides	Arginine and proline metabolism	1	9	0.3777104315262089	E19		
+brown	F. verticillioides	Nucleotide metabolism	1	10	0.3890980704278527	E84		
+brown	F. verticillioides	Biosynthesis of amino acids	2	22	0.4061183049152559	E119,E120	,	$
+brown	F. verticillioides	Biosynthesis of cofactors	1	29	0.4190569483984857	E169		
+brown	F. verticillioides	Carbon metabolism	0	6	0.4193018438587361			
+brown	F. verticillioides	Biosynthesis of nucleotide sugars	0	2	0.4193018438587361			
+brown	F. verticillioides	Nitrogen cycle	0	0	0.4193018438587361			
+brown	F. verticillioides	Sulfur cycle	0	1	0.4193018438587361			
+brown	F. verticillioides	Glycolysis / Gluconeogenesis	0	2	0.4193018438587361			
+brown	F. verticillioides	Citrate cycle (TCA cycle)	0	3	0.4193018438587361			
+brown	F. verticillioides	Pentose phosphate pathway	0	2	0.4193018438587361			
+brown	F. verticillioides	Pentose and glucuronate interconversions	0	2	0.4193018438587361			
+brown	F. verticillioides	Ascorbate and aldarate metabolism	0	3	0.4193018438587361			
+brown	F. verticillioides	Glyoxylate and dicarboxylate metabolism	0	5	0.4193018438587361			
+brown	F. verticillioides	Propanoate metabolism	0	4	0.4193018438587361			
+brown	F. verticillioides	C5-Branched dibasic acid metabolism	0	2	0.4193018438587361			
+brown	F. verticillioides	Inositol phosphate metabolism	0	1	0.4193018438587361			
+brown	F. verticillioides	Carbon fixation by Calvin cycle	0	2	0.4193018438587361			
+brown	F. verticillioides	Methane metabolism	0	4	0.4193018438587361			
+brown	F. verticillioides	Nitrogen metabolism	0	4	0.4193018438587361			
+brown	F. verticillioides	Sulfur metabolism	0	2	0.4193018438587361			
+brown	F. verticillioides	Steroid biosynthesis	0	15	0.4193018438587361			
+brown	F. verticillioides	Glycerolipid metabolism	0	1	0.4193018438587361			
+brown	F. verticillioides	Glycerophospholipid metabolism	0	6	0.4193018438587361			
+brown	F. verticillioides	Ether lipid metabolism	0	2	0.4193018438587361			
+brown	F. verticillioides	Arachidonic acid metabolism	0	1	0.4193018438587361			
+brown	F. verticillioides	Pyrimidine metabolism	0	2	0.4193018438587361			
+brown	F. verticillioides	Lysine biosynthesis	0	3	0.4193018438587361			
+brown	F. verticillioides	Lysine degradation	0	4	0.4193018438587361			
+brown	F. verticillioides	Arginine biosynthesis	0	3	0.4193018438587361			
+brown	F. verticillioides	Histidine metabolism	0	1	0.4193018438587361			
+brown	F. verticillioides	Tyrosine metabolism	0	12	0.4193018438587361			
+brown	F. verticillioides	Phenylalanine metabolism	0	4	0.4193018438587361			
+brown	F. verticillioides	Tryptophan metabolism	0	3	0.4193018438587361			
+brown	F. verticillioides	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.4193018438587361			
+brown	F. verticillioides	Phosphonate and phosphinate metabolism	0	2	0.4193018438587361			
+brown	F. verticillioides	Selenocompound metabolism	0	2	0.4193018438587361			
+brown	F. verticillioides	Cyanoamino acid metabolism	0	3	0.4193018438587361			
+brown	F. verticillioides	D-Amino acid metabolism	0	3	0.4193018438587361			
+brown	F. verticillioides	Glutathione metabolism	0	7	0.4193018438587361			
+brown	F. verticillioides	Amino sugar and nucleotide sugar metabolism	0	2	0.4193018438587361			
+brown	F. verticillioides	Biosynthesis of various nucleotide sugars	0	1	0.4193018438587361			
+brown	F. verticillioides	N-Glycan biosynthesis	0	2	0.4193018438587361			
+brown	F. verticillioides	Various types of N-glycan biosynthesis	0	0	0.4193018438587361			
+brown	F. verticillioides	Mannose type O-glycan biosynthesis	0	0	0.4193018438587361			
+brown	F. verticillioides	Other types of O-glycan biosynthesis	0	0	0.4193018438587361			
+brown	F. verticillioides	Glycosaminoglycan degradation	0	0	0.4193018438587361			
+brown	F. verticillioides	Glycosphingolipid biosynthesis	0	0	0.4193018438587361			
+brown	F. verticillioides	Glycosphingolipid biosynthesis	0	0	0.4193018438587361			
+brown	F. verticillioides	Thiamine metabolism	0	3	0.4193018438587361			
+brown	F. verticillioides	Riboflavin metabolism	0	6	0.4193018438587361			
+brown	F. verticillioides	Vitamin B6 metabolism	0	2	0.4193018438587361			
+brown	F. verticillioides	Nicotinate and nicotinamide metabolism	0	5	0.4193018438587361			
+brown	F. verticillioides	Biotin metabolism	0	4	0.4193018438587361			
+brown	F. verticillioides	Porphyrin metabolism	0	5	0.4193018438587361			
+brown	F. verticillioides	Ubiquinone and other terpenoid-quinone biosynthesis	0	9	0.4193018438587361			
+brown	F. verticillioides	Sesquiterpenoid and triterpenoid biosynthesis	0	0	0.4193018438587361			
+brown	F. verticillioides	Diterpenoid biosynthesis	0	1	0.4193018438587361			
+brown	F. verticillioides	Carotenoid biosynthesis	0	2	0.4193018438587361			
+brown	F. verticillioides	Caffeine metabolism	0	0	0.4193018438587361			
+brown	F. verticillioides	Penicillin and cephalosporin biosynthesis	0	0	0.4193018438587361			
+brown	F. verticillioides	Carbapenem biosynthesis	0	1	0.4193018438587361			
+brown	F. verticillioides	Monobactam biosynthesis	0	0	0.4193018438587361			
+brown	F. verticillioides	Staurosporine biosynthesis	0	0	0.4193018438587361			
+brown	F. verticillioides	Aflatoxin biosynthesis	0	2	0.4193018438587361			
+brown	F. verticillioides	Biosynthesis of various siderophores	0	2	0.4193018438587361			
+brown	F. verticillioides	Biosynthesis of various plant secondary metabolites	0	3	0.4193018438587361			
+brown	F. verticillioides	Atrazine degradation	0	0	0.4193018438587361			
+brown	F. verticillioides	Aminoacyl-tRNA biosynthesis	0	11	0.4193018438587361			
+brown	cowpea (plant control)	Isoflavonoid biosynthesis	24	42	9.345707049466828e-06	E291,E366,E113,E364,E365,E226,E228,E249,E227,E250,E229,E222,E225,E414,E242,E231,E416,E224,E232,E322,E363,E234,E241,E323	C00509/C06561/C08578/C09614/C09751/C09826/C15567/C16232,C00858/C12125,C09126,C00858/C12125,C00858/C12125,C10216,C10216,C01477/C02495/C06563/C10044,C10216,C01477/C02495/C06563/C10044,C05844/C10208/C12123,C08650/C09762/C09827/C16404,C08650/C09762/C09827/C16404,C10503,C00974/C01378/C05631/C12631/C15525/C16233,C05844/C10208/C12123,C10503,C08650/C09762/C09827/C16404,C05844/C10208/C12123,C01514/C05903/C12134,C00858/C12125,C10208/C12123,C00974/C01378/C05631/C12631/C15525/C16233,C01514/C05903/C12134	Naringenin/Naringenin chalcone/Butein/Butin/Garbanzol/Pinobanksin/2,7,4'-Trihydroxyisoflavanone/6,7,4'-Trihydroxyflavanone$Formononetin/Isoformononetin$Genistin$Formononetin/Isoformononetin$Formononetin/Isoformononetin$Daidzin$Daidzin$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Daidzin$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Medicarpin$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Medicarpin$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Luteolin/Kaempferol/2'-Hydroxygenistein$Formononetin/Isoformononetin$Daidzein/7,4'-Dihydroxyflavone$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$Luteolin/Kaempferol/2'-Hydroxygenistein
+brown	cowpea (plant control)	Flavonoid biosynthesis	18	43	1.8691414098933652e-05	E291,E225,E323,E241,E242,E231,E224,E249,E166,E322,E232,E332,E250,E454,E229,E222,E234,E142	C00509/C06561/C08578/C09614/C09751/C09826/C15567/C16232,C08650/C09762/C09827/C16404,C01514/C05903/C12134,C00974/C01378/C05631/C12631/C15525/C16233,C00974/C01378/C05631/C12631/C15525/C16233,C05844/C10208/C12123,C08650/C09762/C09827/C16404,C01477/C02495/C06563/C10044,C00852/C01527,C01514/C05903/C12134,C05844/C10208/C12123,C16405,C01477/C02495/C06563/C10044,C00774/C09320/C12124/C12128/C16415,C05844/C10208/C12123,C08650/C09762/C09827/C16404,C10208/C12123,C03648/C05907/C06562/C09727/C09736	Naringenin/Naringenin chalcone/Butein/Butin/Garbanzol/Pinobanksin/2,7,4'-Trihydroxyisoflavanone/6,7,4'-Trihydroxyflavanone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Luteolin/Kaempferol/2'-Hydroxygenistein$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$Dihydrokaempferol/Fustin/Eriodictyol/2-Hydroxy-2,3-dihydrogenistein/Eriodictyol chalcone/2,6,7,4'-Tetrahydroxyisoflavanone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Chlorogenate/Scopolin$Luteolin/Kaempferol/2'-Hydroxygenistein$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Homoeriodictyol chalcone$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Phloretin/Afzelechin/Apiforol/(-)-Epiafzelechin/5-Deoxyleucopelargonidin$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$Isoliquiritigenin/Liquiritigenin/Pinocembrin/Pinocembrin chalcone$Daidzein/7,4'-Dihydroxyflavone$cis-3,4-Leucopelargonidin/Luteoforol/(+)-Catechin/(-)-Epicatechin/Fisetinidol-4beta-ol
+brown	cowpea (plant control)	Taurine and hypotaurine metabolism	4	6	0.0024392295399108	E233,E229,E232,E231	C05844,C05844/C10208/C12123,C05844/C10208/C12123,C05844/C10208/C12123	5-L-Glutamyl-taurine$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone$5-L-Glutamyl-taurine/Daidzein/7,4'-Dihydroxyflavone
+brown	cowpea (plant control)	Galactose metabolism	3	7	0.0359996635545462	E37,E65,E64	C00089/C00185/C00208/C00243/C01083/C01235/C05400/C05402,C00794,C00794	Sucrose/Cellobiose/Maltose/Lactose/alpha,alpha-Trehalose/alpha-D-Galactosyl-(1->3)-1D-myo-inositol/Epimelibiose/Melibiose$D-Sorbitol$D-Sorbitol
+brown	cowpea (plant control)	Flavone and flavonol biosynthesis	7	25	0.0462799413089597	E323,E219,E249,E250,E199,E322,E198	C01514/C05903/C12134,C05625/C12634/C16490,C01477/C02495/C06563/C10044,C01477/C02495/C06563/C10044,C21833,C01514/C05903/C12134,C21833	Luteolin/Kaempferol/2'-Hydroxygenistein$Rutin/Kaempferol 3-O-beta-D-glucosyl-(1->2)-beta-D-glucoside/Kaempferol 3-O-beta-D-glucosylgalactoside$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Apigenin/2'-Hydroxydaidzein/Genistein/Galangin$Kaempferol-3-O-rutinoside$Luteolin/Kaempferol/2'-Hydroxygenistein$Kaempferol-3-O-rutinoside
+brown	cowpea (plant control)	Anthocyanin biosynthesis	1	1	0.0729619349351875	E209		
+brown	cowpea (plant control)	Fructose and mannose metabolism	2	6	0.1258586368351697	E64,E65	C00794,C00794	D-Sorbitol$D-Sorbitol
+brown	cowpea (plant control)	Pyrimidine metabolism	1	2	0.1462790067382547	E23		
+brown	cowpea (plant control)	Stilbenoid, diarylheptanoid and gingerol biosynthesis	1	2	0.1462790067382547	E166	C00852/C01527	Chlorogenate/Scopolin
+brown	cowpea (plant control)	Linoleic acid metabolism	2	8	0.206923299782245	E347,E449	,	$
+brown	cowpea (plant control)	Valine, leucine and isoleucine degradation	2	8	0.206923299782245	E23,E178	,	$
+brown	cowpea (plant control)	Lipoic acid metabolism	1	3	0.2151662133998747	E178		
+brown	cowpea (plant control)	Sphingolipid metabolism	4	19	0.2168204035476304	E470,E499,E529,E528	,,,	$$$
+brown	cowpea (plant control)	Valine, leucine and isoleucine biosynthesis	2	9	0.2452874272203063	E179,E178	,	$
+brown	cowpea (plant control)	Pantothenate and CoA biosynthesis	2	9	0.2452874272203063	E413,E411	,	$
+brown	cowpea (plant control)	Pyruvate metabolism	1	4	0.2751656526574518	E179		
+brown	cowpea (plant control)	Fatty acid elongation	1	4	0.2751656526574518	E513		
+brown	cowpea (plant control)	beta-Alanine metabolism	1	4	0.2751656526574518	E23		
+brown	cowpea (plant control)	Terpenoid backbone biosynthesis	1	4	0.2751656526574518	E8		
+brown	cowpea (plant control)	Glucosinolate metabolism	2	10	0.2830534294072018	E269,E178	,	$
+brown	cowpea (plant control)	2-Oxocarboxylic acid metabolism	4	22	0.2958663937720208	E23,E269,E179,E178	,,,	$$$
+brown	cowpea (plant control)	Cutin, suberine and wax biosynthesis	5	28	0.3007448528518425	E359,E513,E473,E444,E507	,,,,	$$$$
+brown	cowpea (plant control)	Biosynthesis of unsaturated fatty acids	3	17	0.3196699096270128	E449,E517,E513	,,	$$
+brown	cowpea (plant control)	Fatty acid metabolism	1	5	0.329903458846179	E513		
+brown	cowpea (plant control)	Butanoate metabolism	1	5	0.329903458846179	E23		
+brown	cowpea (plant control)	Fatty acid degradation	1	5	0.329903458846179	E513		
+brown	cowpea (plant control)	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	1	5	0.329903458846179	E513		
+brown	cowpea (plant control)	Folate biosynthesis	1	5	0.329903458846179	E264		
+brown	cowpea (plant control)	Alanine, aspartate and glutamate metabolism	1	6	0.3677535723965197	E23		
+brown	cowpea (plant control)	Purine metabolism	2	13	0.3745852842496799	E116,E410	,	$
+brown	cowpea (plant control)	Biosynthesis of various plant secondary metabolites	2	14	0.3944822945579948	E481,E166	,C00852/C01527	$Chlorogenate/Scopolin
+brown	cowpea (plant control)	Starch and sucrose metabolism	1	7	0.3952579882431005	E37	C00089/C00185/C00208/C00243/C01083/C01235/C05400/C05402	Sucrose/Cellobiose/Maltose/Lactose/alpha,alpha-Trehalose/alpha-D-Galactosyl-(1->3)-1D-myo-inositol/Epimelibiose/Melibiose
+brown	cowpea (plant control)	alpha-Linolenic acid metabolism	3	22	0.4138746366856384	E377,E347,E517	,,	$$
+brown	cowpea (plant control)	Arginine and proline metabolism	1	9	0.4330800646722927	E23		
+brown	cowpea (plant control)	Nucleotide metabolism	1	10	0.4438743563144269	E116		
+brown	cowpea (plant control)	Cysteine and methionine metabolism	1	10	0.4438743563144269	E23		
+brown	cowpea (plant control)	Biosynthesis of amino acids	2	20	0.4559022812870907	E179,E178	,	$
+brown	cowpea (plant control)	Fatty acid biosynthesis	1	13	0.4628461416248446	E513		
+brown	cowpea (plant control)	Phenylpropanoid biosynthesis	1	17	0.4745282754366781	E166	C00852/C01527	Chlorogenate/Scopolin
+brown	cowpea (plant control)	Steroid biosynthesis	1	18	0.4763133054831263	E481		
+brown	cowpea (plant control)	Diterpenoid biosynthesis	1	20	0.4785749665890973	E530		
+brown	cowpea (plant control)	Brassinosteroid biosynthesis	2	34	0.4804627994130896	E440,E479	,	$
+brown	cowpea (plant control)	Biosynthesis of cofactors	1	44	0.4818272726423117	E264		
+brown	cowpea (plant control)	Carbon metabolism	0	6	0.4818366183493612			
+brown	cowpea (plant control)	Biosynthesis of nucleotide sugars	0	5	0.4818366183493612			
+brown	cowpea (plant control)	Nitrogen cycle	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Sulfur cycle	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Glycolysis / Gluconeogenesis	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Citrate cycle (TCA cycle)	0	3	0.4818366183493612			
+brown	cowpea (plant control)	Pentose phosphate pathway	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Pentose and glucuronate interconversions	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Ascorbate and aldarate metabolism	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Glyoxylate and dicarboxylate metabolism	0	5	0.4818366183493612			
+brown	cowpea (plant control)	Propanoate metabolism	0	3	0.4818366183493612			
+brown	cowpea (plant control)	C5-Branched dibasic acid metabolism	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Inositol phosphate metabolism	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Sulfoquinovose metabolism	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Carbon fixation by Calvin cycle	0	3	0.4818366183493612			
+brown	cowpea (plant control)	Nitrogen metabolism	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Sulfur metabolism	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Glycerolipid metabolism	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Glycerophospholipid metabolism	0	5	0.4818366183493612			
+brown	cowpea (plant control)	Ether lipid metabolism	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Arachidonic acid metabolism	0	3	0.4818366183493612			
+brown	cowpea (plant control)	Glycine, serine and threonine metabolism	0	3	0.4818366183493612			
+brown	cowpea (plant control)	Lysine biosynthesis	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Lysine degradation	0	3	0.4818366183493612			
+brown	cowpea (plant control)	Arginine biosynthesis	0	3	0.4818366183493612			
+brown	cowpea (plant control)	Histidine metabolism	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Tyrosine metabolism	0	5	0.4818366183493612			
+brown	cowpea (plant control)	Phenylalanine metabolism	0	4	0.4818366183493612			
+brown	cowpea (plant control)	Tryptophan metabolism	0	4	0.4818366183493612			
+brown	cowpea (plant control)	Phenylalanine, tyrosine and tryptophan biosynthesis	0	8	0.4818366183493612			
+brown	cowpea (plant control)	Phosphonate and phosphinate metabolism	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Selenocompound metabolism	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Cyanoamino acid metabolism	0	3	0.4818366183493612			
+brown	cowpea (plant control)	D-Amino acid metabolism	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Glutathione metabolism	0	7	0.4818366183493612			
+brown	cowpea (plant control)	Amino sugar and nucleotide sugar metabolism	0	4	0.4818366183493612			
+brown	cowpea (plant control)	Biosynthesis of various nucleotide sugars	0	2	0.4818366183493612			
+brown	cowpea (plant control)	N-Glycan biosynthesis	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Various types of N-glycan biosynthesis	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Other types of O-glycan biosynthesis	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Glycosaminoglycan degradation	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Glycosphingolipid biosynthesis	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Glycosphingolipid biosynthesis	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Glycosphingolipid biosynthesis	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Lipopolysaccharide biosynthesis	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Thiamine metabolism	0	6	0.4818366183493612			
+brown	cowpea (plant control)	Riboflavin metabolism	0	5	0.4818366183493612			
+brown	cowpea (plant control)	Vitamin B6 metabolism	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Nicotinate and nicotinamide metabolism	0	5	0.4818366183493612			
+brown	cowpea (plant control)	Biotin metabolism	0	4	0.4818366183493612			
+brown	cowpea (plant control)	One carbon pool by folate	0	3	0.4818366183493612			
+brown	cowpea (plant control)	Porphyrin metabolism	0	8	0.4818366183493612			
+brown	cowpea (plant control)	Ubiquinone and other terpenoid-quinone biosynthesis	0	26	0.4818366183493612			
+brown	cowpea (plant control)	Monoterpenoid biosynthesis	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Sesquiterpenoid and triterpenoid biosynthesis	0	1	0.4818366183493612			
+brown	cowpea (plant control)	Carotenoid biosynthesis	0	14	0.4818366183493612			
+brown	cowpea (plant control)	Zeatin biosynthesis	0	7	0.4818366183493612			
+brown	cowpea (plant control)	Indole alkaloid biosynthesis	0	2	0.4818366183493612			
+brown	cowpea (plant control)	Isoquinoline alkaloid biosynthesis	0	3	0.4818366183493612			
+brown	cowpea (plant control)	Tropane, piperidine and pyridine alkaloid biosynthesis	0	7	0.4818366183493612			
+brown	cowpea (plant control)	Caffeine metabolism	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Betalain biosynthesis	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Monobactam biosynthesis	0	0	0.4818366183493612			
+brown	cowpea (plant control)	Aminoacyl-tRNA biosynthesis	0	11	0.4818366183493612			

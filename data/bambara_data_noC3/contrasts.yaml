@@ -1,0 +1,35 @@
+contrasts:
+  # Within-variety: malted vs control
+  - name: red_malted_vs_control
+    a: { variety: red, treatment: control }
+    b: { variety: red, treatment: malted }
+
+  - name: cream_malted_vs_control
+    a: { variety: cream, treatment: control }
+    b: { variety: cream, treatment: malted }
+
+  - name: brown_malted_vs_control
+    a: { variety: brown, treatment: control }
+    b: { variety: brown, treatment: malted }
+
+  # Within-variety: dehulled vs control
+  - name: red_dehulled_vs_control
+    a: { variety: red, treatment: control }
+    b: { variety: red, treatment: dehulled }
+
+  - name: brown_dehulled_vs_control
+    a: { variety: brown, treatment: control }
+    b: { variety: brown, treatment: dehulled }
+
+  # Cross-variety: controls only
+  - name: control_red_vs_cream
+    a: { variety: red, treatment: control }
+    b: { variety: cream, treatment: control }
+
+  - name: control_red_vs_brown
+    a: { variety: red, treatment: control }
+    b: { variety: brown, treatment: control }
+
+  - name: control_cream_vs_brown
+    a: { variety: cream, treatment: control }
+    b: { variety: brown, treatment: control }

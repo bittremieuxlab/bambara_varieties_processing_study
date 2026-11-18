@@ -1,0 +1,15 @@
+palette:
+  # variety colours — a shade matching the seed colour
+  red:    "#a42727"
+  cream:  "#eece9e"
+  brown:  "#48340f"
+  # treatment colours — visually distinct from the variety hues above
+  control:  "#c2c1c2"
+  malted:   "#2f4b26"
+  dehulled: "#ABDA01"
+
+markers:
+  # PCA marker shapes when marker_col='treatment'
+  control:  o
+  malted:   ^
+  dehulled: s

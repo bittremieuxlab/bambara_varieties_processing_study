@@ -1,0 +1,13 @@
+metabproject[structures,spectra] @ git+https://github.com/AlejandroMC28/metabproject@v0.2.1
+pandas==3.0.5
+numpy==2.5.2
+scipy==1.16.3
+scikit-learn==1.9.0
+matplotlib==3.11.1
+seaborn==0.13.2
+pyarrow==25.0.1
+PyYAML==6.0.3
+networkx==3.4.2
+rdkit==2026.3.5
+pyteomics==5.0.1
+spectrum_utils==0.5.0

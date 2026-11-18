@@ -1,0 +1,9 @@
+contrasts:
+  # Within-variety: malted vs dehulled (cream has no dehulled group). Positive log2fc = higher in malt.
+  - name: red_malted_vs_dehulled
+    a: { variety: red, treatment: dehulled }
+    b: { variety: red, treatment: malted }
+
+  - name: brown_malted_vs_dehulled
+    a: { variety: brown, treatment: dehulled }
+    b: { variety: brown, treatment: malted }

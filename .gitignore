@@ -1,0 +1,4 @@
+projects/
+output/
+.venv/
+__pycache__/
