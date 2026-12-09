@@ -23,6 +23,7 @@ PAL = yaml.safe_load((P / "viz.yaml").read_text())["palette"]
 MM = 1 / 25.4
 W, H = 190, 231
 FS, FS_TICK, FS_SMALL, FS_PANEL = 7, 6, 6, 8
+FS_NET = 8
 TREATMENTS = ["control", "dehulled", "malted"]
 R_MIN, R_MAX = 1.1, 2.3
 PATHWAY = {"Fatty acids": "#3b6fb6", "Terpenoids": "#8e5aa8", "Shikimates and Phenylpropanoids": "#e0a526",
@@ -34,19 +35,20 @@ FAMILY = {17: "fatty acyls,\nglycerolipids", 12: "triterpene\naglycones", 36: "s
           2: "flavan-3-ols", 52: "prenyl\nflavonoids (d)", 134: "dihydro-\nflavonols", 8: "daidzein (d)",
           135: "procyanidins", 53: "purine\nnucleosides", 75: "peptides"}
 CONTAMINANT = [31]
-LINE_H, CHAR_W = 2.3, 1.12
+LINE_H, CHAR_W = 3.07, 1.49
+NAME_DX = {1389: 3}
 TILES = [
     ("b", [36], "soyasaponins", (3, 66, 108, 79),
      {2408: "dehydrosoyasaponin I", 2283: "soyasaponin I"}, [2283, 2408]),
     ("c", [43], "diterpenoids", (114, 66, 73, 79),
      {1389: "kaurane diacid", 1469: "tetrahydroxy-ent-kauranoic acid"}, [1389, 1469]),
     ("d", [[8, 52], [181, 92, 299, 284]], "daidzein and prenylated flavonoids", (3, 3, 70, 60),
-     {1498: ("daidzein", 80), 2001: ("abyssinone II", 125), 2057: ("3'-prenyldaidzein", 90), 1570: ("fellavine", 90),
-      1899: ("5-deoxykievitone", 270), 2115: ("pyranocoumarin", 270)},
-     [1498, 2057]),
+     {1498: ("daidzein", 105), 2001: ("abyssinone II", 75), 2057: ("3'-prenyldaidzein", 90), 1570: ("fellavine", 70),
+      1899: ("5-deoxykievitone", 115), 2115: ("pyranocoumarin", 270)},
+     [2057]),
     ("e", [10], "flavonoid glycosides", (76, 3, 68, 60),
-     {858: ("daidzin", 95), 761: ("daidzein diglucoside", 150), 1314: ("genistin", 255), 1154: ("rutin", 290),
-      179: ("raffinose", 215), 1200: ("daidzein hexoside", 40)},
+     {858: ("daidzin", 80), 761: ("daidzein diglucoside", 145), 1314: ("genistin", 255), 1154: ("rutin", 290),
+      179: ("raffinose", 215), 1200: ("daidzein hexoside", 30)},
      []),
 ]
 
@@ -127,7 +129,7 @@ def panel_a(ax, aw, ah):
         dx = (s - 0.8 - d) / 2
         pos = {n: (x0 + 0.4 + dx + p[0] * d, y0 + p[1] * d) for n, p in lays[comp].items()}
         if comp in FAMILY:
-            ax.text(x0 + s / 2, y0 - 0.5, FAMILY[comp], fontsize=FS_SMALL, ha="center", va="top", linespacing=1.0)
+            ax.text(x0 + s / 2, y0 - 0.5, FAMILY[comp], fontsize=FS_NET, ha="center", va="top", linespacing=1.0)
         for a, b in g.edges:
             ax.plot(*zip(pos[a], pos[b]), color="#b5b5b5", lw=0.25, zorder=1)
         for big in (False, True):
@@ -226,8 +228,10 @@ def pie(ax, xy, f, r):
                         edgecolor="black" if hc.get(f, False) else "#8a8a8a", zorder=4))
 
 
-STRIP_H = 15
+STRIP_H = 19
 BOND_MM = 1.3
+SIDE: set = set()
+SIDE_W = 30
 VECTOR_DPI = 1000
 
 
@@ -265,20 +269,38 @@ def tile(fig, letter, comps, title, box, labels, structs):
     ax.set_ylim(0, ah)
     ax.set_aspect("equal")
     ax.axis("off")
-    base = STRIP_H if structs else 0
-    pos, e = family_layout(comps, aw, ah - base)
-    pos = {f: p + [0, base] for f, p in pos.items()}
+    side = letter in SIDE and len(structs) == 2
+    base = STRIP_H if structs and not side else 0
+    left = SIDE_W if side else 0
+    pos, e = family_layout(comps, aw - 2 * left, ah - base)
+    pos = {f: p + [left, base] for f, p in pos.items()}
     for a, b, cos in e:
         ax.plot(*zip(pos[a], pos[b]), color="#a3a3a3", lw=0.3 + 1.6 * (cos - 0.7) / 0.3, zorder=1,
                 solid_capstyle="round")
     for f, p in pos.items():
         pie(ax, p, f, R_MIN + (R_MAX - R_MIN) * size[f])
-    callouts(ax, pos, labels, aw, ah, base)
+    callouts(ax, pos, {f: v for f, v in labels.items() if f not in structs}, aw, ah, base)
+    structs = sorted(structs, key=lambda f: pos[f][0])
     cell = aw / max(len(structs), 1)
     for i, f in enumerate(structs):
         name = labels[f][0] if isinstance(labels[f], tuple) else labels[f]
-        structure(ax, f, i * cell + 1, 3, cell - 2, STRIP_H - 3.5)
-        ax.text((i + 0.5) * cell, 0.3, name, fontsize=FS_SMALL, ha="center", va="bottom")
+        if side:
+            bx, by, bw, bh = (1 if i == 0 else aw - SIDE_W + 1), ah / 2 - 9, SIDE_W - 2, 22
+            structure(ax, f, bx, by, bw, bh)
+            ax.text(bx + bw / 2, by - 0.5, name, fontsize=FS_NET, ha="center", va="top")
+            top = np.array([bx + bw if i == 0 else bx, by + bh / 2])
+        else:
+            bw = min(cell, 32) - 2
+            cx = np.clip(pos[f][0], bw / 2 + 1, aw - bw / 2 - 1) if len(structs) == 1 else (i + 0.5) * cell
+            structure(ax, f, cx - bw / 2, 3, bw, STRIP_H - 3.5)
+            nx_ = cx + NAME_DX.get(f, 0)
+            t = ax.text(nx_, 0.3, name, fontsize=FS_NET, ha="center", va="bottom")
+            bb = t.get_window_extent().transformed(ax.transData.inverted())
+            t.set_x(nx_ + max(0, 1 - bb.x0) - max(0, bb.x1 - (aw - 1)))
+            top = np.array([cx, STRIP_H - 0.3])
+        d = top - pos[f]
+        rim = pos[f] + d / np.linalg.norm(d) * (R_MIN + (R_MAX - R_MIN) * size[f])
+        ax.plot(*zip(rim, top), color="black", lw=0.4, zorder=5)
 
 
 def callouts(ax, pos, labels, aw, ah, y_min=0, sep=np.radians(28), out=2.5):
@@ -310,7 +332,7 @@ def callouts(ax, pos, labels, aw, ah, y_min=0, sep=np.radians(28), out=2.5):
             hi = {"left": aw - 1 - tw, "right": aw - 1, "center": aw - 1 - tw / 2}[ha]
             xt = np.clip(c + u * radius, [lo, y_min + 1.5], [hi, ah - 1.5])
             va = "bottom" if u[1] > 0.35 else "top" if u[1] < -0.35 else "center"
-            ax.annotate(labels[f], pos[f], xytext=xt, textcoords="data", fontsize=FS_SMALL, ha=ha, va=va,
+            ax.annotate(labels[f], pos[f], xytext=xt, textcoords="data", fontsize=FS_NET, ha=ha, va=va,
                         zorder=5, arrowprops=dict(arrowstyle="-", lw=0.4, color="black", shrinkA=0, shrinkB=2.5))
 
 
