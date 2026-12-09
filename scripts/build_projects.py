@@ -51,4 +51,5 @@ ext, analysis = DATA / "external", p.path / "analysis"
 (analysis / "masst" / "reference").mkdir(parents=True, exist_ok=True)
 shutil.copy(ext / "mummichog_pathways.tsv", analysis / "mummichog" / "pathways.tsv")
 shutil.copy(ext / "masst_matches.tsv", analysis / "masst" / "matches.tsv")
+shutil.copy(ext / "masst_all_matches_redu.tsv", analysis / "masst" / "all_matches_redu.tsv")
 shutil.copy(ext / "plant_masst_lineages.csv", analysis / "masst" / "reference" / "plant_masst_lineages.csv")

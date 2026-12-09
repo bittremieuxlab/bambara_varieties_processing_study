@@ -37,7 +37,9 @@ which changes text metrics but not the data.
 
 `data/external/`: results of web or separate-environment searches, used as they are:
 `mummichog_pathways.tsv` (mummichog 2.7 against KEGG models, Figure 5a), `masst_matches.tsv` and
-`plant_masst_lineages.csv` (fastMASST, microbeMASST and plantMASST, Figure 5c).
+`plant_masst_lineages.csv` (fastMASST, microbeMASST and plantMASST, Figure 5c), and
+`masst_all_matches_redu.tsv` (every fastMASST match of the Figure 5c features with its pan-ReDU, GFOP and
+MassIVE dataset metadata, Figure 5c).
 
 Raw mzML files: [MassIVE accession].
 

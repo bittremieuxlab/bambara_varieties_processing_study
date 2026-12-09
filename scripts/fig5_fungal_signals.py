@@ -35,10 +35,13 @@ GROUPS = [("control", "red"), ("control", "cream"), ("control", "brown"),
 COMPOUNDS = [(1631, "Aflatoxin B1"),
              (2020, "O-Methylsterigmatocystin (AFB1 precursor)"),
              (2253, "α-Cyclopiazonic acid")]
-SHORT = {1513: "tetramethoxyxanthone"}
+SHORT: dict[int, str] = {}
+UNNAMED = {1513}
 NAMES = {fid: name.split(" (")[0] for fid, name in COMPOUNDS}
 SOURCES = {"Aspergillus": "#c2571a", "other fungal genera": "#e0995e", "fungi, genus not given": "#cbb8a0",
-           "bacteria": "#8c8c8c", "plants": "#2e7d4f"}
+           "bacteria": "#8c8c8c", "plants": "#2e7d4f",
+           "foods (incl. Global FoodOmics)": "#3f8fb0", "other": "#dcdcdc"}
+FOODS, OTHER = list(SOURCES)[5:]
 
 plt.rcParams.update({
     "font.family": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans"], "font.size": FS,
@@ -144,6 +147,22 @@ def masst_counts():
     return c[keep].assign(fungal=fungal, datasets=datasets).sort_values(["fungal", "Aspergillus"])
 
 
+def masst_distinct(features):
+    """Panel c data: every fastMASST match of the features, one count per distinct file, by source; studies merged."""
+    import masst_context
+    t = masst_context.t
+    t = t[t.feature_id.isin(features)].assign(labelled=lambda d: d.masst.notna())
+    t = t.sort_values("labelled", ascending=False).drop_duplicates(["feature_id", "file"])
+    genus = t.masst_genus.where(t.masst_genus.notna(), t.redu_NCBIGenus.where(t.redu_NCBIGenus != "missing value"))
+    t["src"] = t.cat.map({"bacterium": "bacteria", "plant": "plants", "food": FOODS, "fermented food": FOODS}).fillna(OTHER)
+    fungus = t.cat == "fungus"
+    t.loc[fungus, "src"] = np.where(genus[fungus].isna(), "fungi, genus not given",
+                                    np.where(genus[fungus] == "Aspergillus", "Aspergillus", "other fungal genera"))
+    c = pd.crosstab(t.feature_id, t.src).reindex(index=features, columns=list(SOURCES), fill_value=0)
+    fungal = c[list(SOURCES)[:3]].sum(axis=1)
+    return c.assign(fungal=fungal, datasets=t.groupby("feature_id").study.nunique()).sort_values(["fungal", "Aspergillus"])
+
+
 def bars(ax, c):
     """Panel c."""
     y = np.arange(len(c))
@@ -153,7 +172,7 @@ def bars(ax, c):
                 label=src, zorder=2)
         left += c[src]
     for i, (total, n_ds) in enumerate(zip(left, c.datasets)):
-        ax.text(total + 0.4, i, f"{int(total)} files · {n_ds} dataset{'s' if n_ds > 1 else ''}", va="center",
+        ax.text(total + 0.6, i, f"{int(total)} files · {n_ds} stud{'ies' if n_ds > 1 else 'y'}", va="center",
                 fontsize=FS_SMALL, color="#4a4a4a")
     ax.set_yticks(y, [label(f) for f in c.index], fontsize=FS_TICK)
     for lab, f in zip(ax.get_yticklabels(), c.index):
@@ -174,7 +193,7 @@ def label(f):
     """Feature label for panel c, named as in panel b; m/z and RT where there is no confident annotation."""
     if f in NAMES:
         return f"feature {f} · {NAMES[f]}"
-    name = ann.compound_name.get(f) if pd.notna(ann.confidence.get(f)) else None
+    name = ann.compound_name.get(f) if pd.notna(ann.confidence.get(f)) and f not in UNNAMED else None
     if not isinstance(name, str):
         return f"feature {f} · m/z {ms1.at[f, 'mz']:.3f} · RT {ms1.at[f, 'rt']:.2f}"
     name = re.sub(r"^Massbank:\w+ ", "", name).split(" [M")[0].split("|")[0]
@@ -189,7 +208,7 @@ ax_a.get_legend().set_bbox_to_anchor((-0.1, -0.32), transform=ax_a.transAxes)
 for i, (fid, name) in enumerate(COMPOUNDS):
     boxes(fig.add_axes(rect(130, 118 - 27 * i, 55, 17)), fid, name, bottom=i == len(COMPOUNDS) - 1)
 fig.text(126 / W, 100 / H, "log$_2$ abundance", rotation=90, va="center", ha="right", fontsize=FS)
-bars(fig.add_axes(rect(52, 10, 132, 38)), masst_counts())
+bars(fig.add_axes(rect(52, 10, 132, 38)), masst_distinct(list(masst_counts().index)))
 for x, y, letter in [(3, 146, "a"), (120, 146, "b"), (3, 51, "c")]:
     fig.text(x / W, y / H, letter, fontsize=FS_PANEL, fontweight="bold", va="top")
 for ext in ("pdf", "svg", "png"):
