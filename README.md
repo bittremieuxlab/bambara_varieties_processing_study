@@ -1,7 +1,7 @@
 # Bambara groundnut malting and dehulling: figures and tables
 
 Rebuilds the processed data from the MZmine, GNPS2 and SIRIUS exports and writes every figure
-(1–5, S1–S5) and supplementary table (S1, S2) of the manuscript.
+(1–5, S1–S7) and supplementary table (S1, S2) of the manuscript.
 
 ## Run
 
@@ -50,7 +50,8 @@ which changes text metrics but not the data.
 `mummichog_pathways.tsv` (mummichog 2.7 against KEGG models, Figure 5a), `masst_matches.tsv` and
 `plant_masst_lineages.csv` (fastMASST, microbeMASST and plantMASST, Figure 5c), and
 `masst_all_matches_redu.tsv` (every fastMASST match of the Figure 5c features with its pan-ReDU, GFOP and
-MassIVE dataset metadata, Figure 5c).
+MassIVE dataset metadata, Figures 5c, S6 and S7), and
+`biotransformer_omest_products.tsv` (BioTransformer predictions from O-methylsterigmatocystin, Figure S7b).
 
 Raw mzML files: [MassIVE accession].
 

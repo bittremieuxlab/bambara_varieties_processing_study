@@ -24,6 +24,7 @@ $PY scripts/fig2_chemical_classes.py --stacked
 $PY scripts/fig3_malt_vs_dehull.py
 $PY scripts/fig4_network.py
 $PY scripts/fig5_fungal_signals.py
-for s in figS1_qc_exclusion figS2_specificity figS3_npc_classes figS4_network_clustering figS5_flavonoid_conjugates; do
+for s in figS1_qc_exclusion figS2_specificity figS3_npc_classes figS4_network_clustering figS5_flavonoid_conjugates \
+         figS6_masst_occurrences figS7_omest_series; do
     $PY scripts/$s.py
 done
