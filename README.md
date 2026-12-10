@@ -17,6 +17,17 @@ the intermediate projects are built in `projects/`.
 Figures use Arial. Where it is not installed, matplotlib falls back to Liberation Sans or DejaVu Sans,
 which changes text metrics but not the data.
 
+## Results
+
+`results/` holds the manuscript's supplementary tables as published (identical to what `run_all.sh` writes to
+`output/tables/`):
+
+| File | Content |
+|---|---|
+| `Table_S1_volcano_counts.csv` | significant features up / down per contrast, and shared across varieties vs variety-specific (Figure 1c) |
+| `Table_S2_features.csv` | every analysed feature (3,123): annotation, grouping, abundance and statistics |
+| `Table_S2_features_columns.csv` | column definitions for Table S2 |
+
 ## Data
 
 `data/bambara_data_noC3/`: 24 samples (3 varieties × control / malted / dehulled, cream/dehulled excluded, 3 replicates)

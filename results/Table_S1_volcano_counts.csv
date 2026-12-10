@@ -1,0 +1,28 @@
+section,contrast,category,n_features
+per contrast,"malted / control, red",up,615
+per contrast,"malted / control, red",down,594
+per contrast,"malted / control, cream",up,850
+per contrast,"malted / control, cream",down,412
+per contrast,"malted / control, brown",up,603
+per contrast,"malted / control, brown",down,300
+per contrast,"dehulled / control, red",up,573
+per contrast,"dehulled / control, red",down,455
+per contrast,"dehulled / control, brown",up,644
+per contrast,"dehulled / control, brown",down,549
+per contrast,"cream / red, control",up,142
+per contrast,"cream / red, control",down,331
+per contrast,"brown / red, control",up,83
+per contrast,"brown / red, control",down,190
+per contrast,"brown / cream, control",up,137
+per contrast,"brown / cream, control",down,114
+shared across varieties,malted,shared up,445
+shared across varieties,malted,shared down,170
+shared across varieties,malted,partial,435
+shared across varieties,malted,red only,278
+shared across varieties,malted,cream only,296
+shared across varieties,malted,brown only,77
+shared across varieties,dehulled,shared up,454
+shared across varieties,dehulled,shared down,342
+shared across varieties,dehulled,partial,14
+shared across varieties,dehulled,red only,218
+shared across varieties,dehulled,brown only,383

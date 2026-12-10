@@ -1,0 +1,70 @@
+column,description
+feature_id,MZmine feature ID (as in the figures and text)
+mz,"Precursor m/z (MZmine, averaged over samples); runs about -3.9 ppm low (Methods)"
+rt_min,"Retention time, min"
+max_height,Highest peak height in any sample (MZmine)
+has_ms2,An MS2 spectrum was paired to the feature
+correlation_group,"MZmine metaCorrelate group (co-eluting, intensity-correlated features)"
+ion_role,"Ion identity within the group: iin:<adduct>, grouped or singleton"
+representative,Kept as the one feature per compound for class-level counts (Methods 2.6)
+parent_feature,"Feature this one is an isotope, adduct or neutral loss of, if any"
+relation_to_parent,"The isotope, adduct or neutral loss linking it to parent_feature"
+in_source_fragment,Confident in-source fragment of parent_feature (Methods 2.6)
+molecular_family,GNPS2 FBMN connected component (blank if not in the network)
+molecular_family_size,Number of features in that component
+molecular_family_name,"Family name used in Figure 4, where named"
+msi_level,"Metabolomics Standards Initiative level: 2, GNPS library match or SIRIUS confidence ≥ 0.64; 3, other in silico structure or class only; blank, no annotation"
+name,Merged annotation (priority GNPS library > SIRIUS structure > CANOPUS class)
+name_curated,Name used in the figures and text after manual MS2 review
+annotation_source,Tools contributing to the merged annotation
+gnps_name,GNPS2 library match
+gnps_mqscore,GNPS2 library cosine (MQScore)
+sirius_name,SIRIUS CSI:FingerID top structure
+sirius_confidence,SIRIUS COSMIC confidence score
+sirius_high_confidence,SIRIUS confidence ≥ 0.64
+formula,Molecular formula of the merged annotation
+adduct,Adduct of the merged annotation
+smiles,SMILES of the merged annotation
+inchikey_2d,First block of the InChIKey of the merged annotation
+npc_pathway,"NPClassifier pathway (CANOPUS, probability ≥ 0.7)"
+npc_superclass,"NPClassifier superclass (CANOPUS, probability ≥ 0.7)"
+npc_class,"NPClassifier class (CANOPUS, probability ≥ 0.7)"
+figures,Figure panels in which the compound is named
+ms2_ions,Diagnostic MS2 ions checked in the manual review (m/z)
+note,Caveats from the manual MS2 review
+n_detected_red_control,"Replicates (of 3) with a peak picked before gap filling, red control"
+n_detected_red_dehulled,"Replicates (of 3) with a peak picked before gap filling, red dehulled"
+n_detected_red_malted,"Replicates (of 3) with a peak picked before gap filling, red malted"
+n_detected_cream_control,"Replicates (of 3) with a peak picked before gap filling, cream control"
+n_detected_cream_malted,"Replicates (of 3) with a peak picked before gap filling, cream malted"
+n_detected_brown_control,"Replicates (of 3) with a peak picked before gap filling, brown control"
+n_detected_brown_dehulled,"Replicates (of 3) with a peak picked before gap filling, brown dehulled"
+n_detected_brown_malted,"Replicates (of 3) with a peak picked before gap filling, brown malted"
+mean_log2_red_control,"Mean log2 abundance (dry-weight normalised, imputed), red control"
+mean_log2_red_dehulled,"Mean log2 abundance (dry-weight normalised, imputed), red dehulled"
+mean_log2_red_malted,"Mean log2 abundance (dry-weight normalised, imputed), red malted"
+mean_log2_cream_control,"Mean log2 abundance (dry-weight normalised, imputed), cream control"
+mean_log2_cream_malted,"Mean log2 abundance (dry-weight normalised, imputed), cream malted"
+mean_log2_brown_control,"Mean log2 abundance (dry-weight normalised, imputed), brown control"
+mean_log2_brown_dehulled,"Mean log2 abundance (dry-weight normalised, imputed), brown dehulled"
+mean_log2_brown_malted,"Mean log2 abundance (dry-weight normalised, imputed), brown malted"
+log2fc_red_dehulled_over_red_control,"log2 fold change, mean log2(red dehulled) - mean log2(red control); positive means higher in red dehulled"
+q_red_dehulled_vs_red_control,"Benjamini-Hochberg q of the Welch t-test, red dehulled vs red control; significant at q < 0.05 and |log2FC| > 1"
+log2fc_red_malted_over_red_control,"log2 fold change, mean log2(red malted) - mean log2(red control); positive means higher in red malted"
+q_red_malted_vs_red_control,"Benjamini-Hochberg q of the Welch t-test, red malted vs red control; significant at q < 0.05 and |log2FC| > 1"
+log2fc_cream_malted_over_cream_control,"log2 fold change, mean log2(cream malted) - mean log2(cream control); positive means higher in cream malted"
+q_cream_malted_vs_cream_control,"Benjamini-Hochberg q of the Welch t-test, cream malted vs cream control; significant at q < 0.05 and |log2FC| > 1"
+log2fc_brown_dehulled_over_brown_control,"log2 fold change, mean log2(brown dehulled) - mean log2(brown control); positive means higher in brown dehulled"
+q_brown_dehulled_vs_brown_control,"Benjamini-Hochberg q of the Welch t-test, brown dehulled vs brown control; significant at q < 0.05 and |log2FC| > 1"
+log2fc_brown_malted_over_brown_control,"log2 fold change, mean log2(brown malted) - mean log2(brown control); positive means higher in brown malted"
+q_brown_malted_vs_brown_control,"Benjamini-Hochberg q of the Welch t-test, brown malted vs brown control; significant at q < 0.05 and |log2FC| > 1"
+log2fc_cream_control_over_red_control,"log2 fold change, mean log2(cream control) - mean log2(red control); positive means higher in cream control"
+q_cream_control_vs_red_control,"Benjamini-Hochberg q of the Welch t-test, cream control vs red control; significant at q < 0.05 and |log2FC| > 1"
+log2fc_brown_control_over_red_control,"log2 fold change, mean log2(brown control) - mean log2(red control); positive means higher in brown control"
+q_brown_control_vs_red_control,"Benjamini-Hochberg q of the Welch t-test, brown control vs red control; significant at q < 0.05 and |log2FC| > 1"
+log2fc_brown_control_over_cream_control,"log2 fold change, mean log2(brown control) - mean log2(cream control); positive means higher in brown control"
+q_brown_control_vs_cream_control,"Benjamini-Hochberg q of the Welch t-test, brown control vs cream control; significant at q < 0.05 and |log2FC| > 1"
+log2fc_red_malted_over_red_dehulled,"log2 fold change, mean log2(red malted) - mean log2(red dehulled); positive means higher in red malted"
+q_red_malted_vs_red_dehulled,"Benjamini-Hochberg q of the Welch t-test, red malted vs red dehulled; significant at q < 0.05 and |log2FC| > 1"
+log2fc_brown_malted_over_brown_dehulled,"log2 fold change, mean log2(brown malted) - mean log2(brown dehulled); positive means higher in brown malted"
+q_brown_malted_vs_brown_dehulled,"Benjamini-Hochberg q of the Welch t-test, brown malted vs brown dehulled; significant at q < 0.05 and |log2FC| > 1"
